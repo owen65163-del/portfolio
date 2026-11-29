@@ -2,7 +2,7 @@
 <html lang="en" data-theme="light" data-site-mode="site" data-route="story" data-site-url="https://hanwen-zhang-portfolio.axialgown3.chatgpt.site">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="description" content="Hanwen Zhang's portfolio of policy analysis, data visualization, design, and media projects.">
   <title>My Story — Hanwen Zhang</title>
@@ -15,9 +15,24 @@
   <div class="page-width topbar">
     <a class="brand" href="../" data-nav="home" aria-label="Hanwen Zhang, home"><img class="brand-mark" src="../assets/portfolio-logo.svg" width="64" height="64" alt=""><span>Hanwen Zhang</span></a>
     <nav class="primary-nav" aria-label="Main navigation">
-      <a href="../work/" data-nav="work">Work</a><a href="../my-story/" data-nav="story" aria-current="page">My Story</a><a href="../contact/" data-nav="contact">Contact</a>
+      <a class="nav-home" href="../" data-nav="home">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../assets/navigation-icons.svg#home"></use></svg>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="../work/" data-nav="work">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../assets/navigation-icons.svg#work"></use></svg>
+        <span class="nav-label">Work</span>
+      </a>
+      <a href="../my-story/" data-nav="story" aria-current="page">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../assets/navigation-icons.svg#story"></use></svg>
+        <span class="nav-label">My Story</span>
+      </a>
+      <a href="../contact/" data-nav="contact">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../assets/navigation-icons.svg#contact"></use></svg>
+        <span class="nav-label">Contact</span>
+      </a>
     </nav>
-    <button class="button settings-trigger" id="display-open" type="button" aria-haspopup="dialog" aria-controls="display-dialog" hidden><span class="type-icon" aria-hidden="true">Aa</span><span>Display settings</span></button>
+    <button class="button settings-trigger" id="display-open" type="button" aria-label="Display settings" aria-haspopup="dialog" aria-controls="display-dialog" hidden><span class="type-icon" aria-hidden="true">Aa</span><span>Display<span class="settings-label-detail"> settings</span></span></button>
   </div>
 </header>
 <main id="main-content" tabindex="-1">
