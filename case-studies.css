@@ -1,0 +1,102 @@
+/* Shared case-study components — same design system for every project. */
+.concept-art { background: var(--soft-accent); background-image: none; }
+/* All Work covers share their actual SVG canvas ratio, even in list view.
+   In-flow images avoid absolutely positioned stretching and cropping. */
+.project-grid .project-art.vector-art {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 860 / 500;
+  align-self: start;
+}
+.project-grid .project-art.vector-art img {
+  position: static;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 860 / 500;
+  object-fit: contain;
+  object-position: center;
+}
+[data-layout="list"] .project-art.vector-art { align-self: center; }
+
+.interactive-case .case-main, .interactive-case .case-sidebar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.45rem, 2.5vw, 2.25rem);
+  align-content: start;
+  min-width: 0;
+}
+.interactive-case .case-main > section,
+.interactive-case .case-sidebar > section { margin-block: 0; min-width: 0; }
+
+.interactive-project { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.interactive-project .project-illustration { margin: 0; border-bottom: 1px solid var(--line); }
+.interactive-project .project-illustration img { display: block; width: 100%; height: auto; aspect-ratio: 860 / 500; object-fit: contain; }
+.interactive-project .project-illustration figcaption {
+  padding: .4rem 1rem;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: .82rem;
+}
+.interactive-project .media-caption { padding: clamp(.95rem, 1.7vw, 1.25rem); }
+.interactive-project .resource-name { margin-bottom: .9rem; font-weight: 650; line-height: 1.5; }
+.interactive-project .button-row { margin-top: .75rem; }
+.interactive-project .document-preview:not([hidden]) { margin-top: 1rem; }
+.interactive-project .document-preview iframe { max-width: 100%; width: 100%; }
+.interactive-project .media-status:not([hidden]) { margin-top: .75rem; }
+
+.interactive-case .workflow-list {
+  list-style: none;
+  counter-reset: project-step;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .65rem;
+}
+.interactive-case .workflow-list li {
+  position: relative;
+  counter-increment: project-step;
+  padding: 1rem 1rem 1rem 3.6rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.interactive-case .workflow-list li::before {
+  content: counter(project-step);
+  position: absolute;
+  top: 1rem;
+  left: .9rem;
+  display: grid;
+  place-items: center;
+  width: 1.95rem;
+  height: 1.95rem;
+  border-radius: 8px;
+  background: var(--soft-accent);
+  color: var(--accent);
+  font-size: .9rem;
+  font-weight: 750;
+  line-height: 1;
+}
+.interactive-case .workflow-list h3 { margin: 0 0 .3rem; font-size: 1.07rem; line-height: 1.35; text-wrap: pretty; }
+.interactive-case .workflow-list p, .interactive-case .project-context p { margin: 0; color: var(--muted); line-height: 1.65; }
+.interactive-case .project-context { border: 1px solid var(--line); border-radius: 12px; padding: 1.05rem; background: var(--surface); }
+.interactive-case .project-context h2 { font-size: 1.17rem; margin-bottom: .5rem; }
+.interactive-case .related-projects ul { margin: 0; padding: 0; list-style: none; }
+.interactive-case .related-projects li + li { border-top: 1px solid var(--line); }
+.interactive-case .related-projects a { display: flex; align-items: center; min-block-size: 2.75rem; padding: .45rem 0; font-weight: 700; }
+.interactive-case .original-artwork { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.interactive-case .original-artwork img { display: block; width: 100%; height: auto; }
+.interactive-case .original-artwork figcaption { padding: .7rem 1rem; color: var(--muted); font-size: .9rem; }
+.interactive-case .project-team { margin-block-start: 1.2rem; font-size: .95rem; }
+:root[data-spacing="spacious"] .interactive-case .workflow-list p,
+:root[data-spacing="spacious"] .interactive-case .project-context p { line-height: 2; word-spacing: .1em; }
+@media (max-width: 48rem) {
+  .interactive-case .case-main, .interactive-case .case-sidebar { gap: 1.4rem; }
+  .interactive-case .case-layout { gap: 1.9rem; }
+}
+@media (max-width: 27rem) {
+  .interactive-case .workflow-list li { padding-left: 3.15rem; }
+  .interactive-case .workflow-list li::before { left: .7rem; width: 1.65rem; height: 1.65rem; }
+}

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">Asian beauty representation analysis</title><desc id="desc">Conceptual film frames, media-analysis lens and global network representing cultural perspectives, not particular people or measured data.</desc>
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#c7cbe7" stroke-width="1"/></pattern>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#909ed1"/></pattern>
+</defs>
+<rect width="860" height="500" fill="#e7e7f5"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="711" cy="126" r="102" fill="#d6d8f1" stroke="#909ed1" stroke-width="1.5"/>
+<circle cx="711" cy="126" r="77" fill="none" stroke="#909ed1" stroke-width="1.5"/>
+<rect x="44" y="349" width="144" height="101" fill="url(#dots)" opacity=".72"/>
+<rect x="144" y="63" width="586" height="400" rx="13" fill="#4655a0" opacity=".14"/>
+<rect x="137" y="51" width="586" height="400" rx="13" fill="#fafaff" stroke="#909ed1" stroke-width="2"/>
+<path d="M138 105h584" stroke="#c7cbe7" stroke-width="2"/>
+<g fill="#a2aedc"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="116" height="12" rx="6" fill="#eaeaf7"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#eaeaf7"/>
+<path d="M642 78h39" stroke="#909ed1" stroke-width="3" stroke-linecap="round"/>
+
+<rect x="160" y="124" width="540" height="306" rx="8" fill="#eaeaf7" stroke="#c7cbe7" stroke-width="1.5"/>
+<!-- Three equally sized 4:5 portrait frames in a compact film strip. -->
+<rect x="173" y="137" width="360" height="184" rx="6" fill="#4655a0"/>
+<g fill="#fafaff" opacity=".7">
+<rect x="181" y="146" width="20" height="7" rx="2"/><rect x="210.5" y="146" width="20" height="7" rx="2"/><rect x="240" y="146" width="20" height="7" rx="2"/><rect x="269.5" y="146" width="20" height="7" rx="2"/><rect x="299" y="146" width="20" height="7" rx="2"/><rect x="328.5" y="146" width="20" height="7" rx="2"/><rect x="358" y="146" width="20" height="7" rx="2"/><rect x="387.5" y="146" width="20" height="7" rx="2"/><rect x="417" y="146" width="20" height="7" rx="2"/><rect x="446.5" y="146" width="20" height="7" rx="2"/><rect x="476" y="146" width="20" height="7" rx="2"/><rect x="505.5" y="146" width="20" height="7" rx="2"/>
+</g>
+<defs>
+ <clipPath id="portrait-frame-1"><rect x="184" y="164" width="109" height="136.25" rx="3"/></clipPath>
+ <clipPath id="portrait-frame-2"><rect x="299" y="164" width="109" height="136.25" rx="3"/></clipPath>
+ <clipPath id="portrait-frame-3"><rect x="414" y="164" width="109" height="136.25" rx="3"/></clipPath>
+</defs>
+<rect x="184" y="164" width="109" height="136.25" rx="3" fill="#d6d8f1"/>
+<rect x="299" y="164" width="109" height="136.25" rx="3" fill="#eaeaf7"/>
+<rect x="414" y="164" width="109" height="136.25" rx="3" fill="#a2aedc"/>
+<g clip-path="url(#portrait-frame-1)">
+ <circle cx="207" cy="190" r="18" fill="#fafaff" opacity=".55"/>
+ <ellipse cx="238.5" cy="213" rx="25" ry="31" fill="#4655a0"/>
+ <path d="M229 238h19v17c21 6 39 23 44 45v5H185v-5c5-22 23-39 44-45z" fill="#4655a0"/>
+</g>
+<g clip-path="url(#portrait-frame-2)">
+ <circle cx="382" cy="190" r="19" fill="#fafaff" opacity=".6"/>
+ <ellipse cx="353.5" cy="213" rx="25" ry="31" fill="#6573b4"/>
+ <path d="M344 238h19v17c21 6 39 23 44 45v5H300v-5c5-22 23-39 44-45z" fill="#6573b4"/>
+</g>
+<g clip-path="url(#portrait-frame-3)">
+ <circle cx="439" cy="190" r="18" fill="#fafaff" opacity=".48"/>
+ <ellipse cx="468.5" cy="213" rx="25" ry="31" fill="#4655a0"/>
+ <path d="M459 238h19v17c21 6 39 23 44 45v5H415v-5c5-22 23-39 44-45z" fill="#4655a0"/>
+</g>
+<g fill="#fafaff" opacity=".7">
+<rect x="181" y="308" width="20" height="7" rx="2"/><rect x="210.5" y="308" width="20" height="7" rx="2"/><rect x="240" y="308" width="20" height="7" rx="2"/><rect x="269.5" y="308" width="20" height="7" rx="2"/><rect x="299" y="308" width="20" height="7" rx="2"/><rect x="328.5" y="308" width="20" height="7" rx="2"/><rect x="358" y="308" width="20" height="7" rx="2"/><rect x="387.5" y="308" width="20" height="7" rx="2"/><rect x="417" y="308" width="20" height="7" rx="2"/><rect x="446.5" y="308" width="20" height="7" rx="2"/><rect x="476" y="308" width="20" height="7" rx="2"/><rect x="505.5" y="308" width="20" height="7" rx="2"/>
+</g>
+<!-- Analysis controls below the filmstrip, with space around the lens. -->
+<rect x="173" y="331" width="360" height="41" rx="5" fill="#fafaff" stroke="#c7cbe7" stroke-width="1.5"/>
+<g fill="#a2aedc">
+ <rect x="190" y="343" width="102" height="6" rx="3"/>
+ <rect x="190" y="355" width="77" height="5" rx="2.5"/>
+ <rect x="321" y="343" width="91" height="6" rx="3"/>
+ <rect x="321" y="355" width="65" height="5" rx="2.5"/>
+</g>
+<path d="M304 340v23" stroke="#c7cbe7" stroke-width="1.5"/>
+<!-- global perspective -->
+<rect x="548" y="137" width="139" height="235" rx="6" fill="#fafaff" stroke="#c7cbe7" stroke-width="1.5"/>
+<circle cx="617" cy="217" r="48" fill="#d6d8f1" stroke="#4655a0" stroke-width="2"/>
+<g fill="none" stroke="#909ed1" stroke-width="1.3"><ellipse cx="617" cy="217" rx="22" ry="48"/><path d="M570 217h95M576 194h82M576 240h82M617 169v96"/></g>
+<g fill="#4655a0"><path d="M582 188l17-6 10 6-7 13 7 10-17 4-13-10zM619 201l15-10 18 8-4 10-10 5-2 14-13 5-7-12zM612 238l12 2 6 15-11 6-13-10z"/></g>
+<path d="M626 199l24 28M593 203l53 18" stroke="#fafaff" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<g fill="#4655a0"><rect x="562" y="284" width="84" height="8" rx="3"/></g>
+<g fill="#a2aedc"><rect x="562" y="301" width="111" height="5" rx="2"/><rect x="562" y="313" width="94" height="5" rx="2"/><rect x="562" y="325" width="104" height="5" rx="2"/><rect x="562" y="339" width="76" height="5" rx="2"/></g>
+<!-- Analytic lens, placed within the controls rather than across a face. -->
+<circle cx="485" cy="348" r="12.5" fill="#fafaff" stroke="#4655a0" stroke-width="3"/>
+<circle cx="485" cy="348" r="7" fill="none" stroke="#a2aedc" stroke-width="1.5"/>
+<path d="M494 357l10 9" stroke="#4655a0" stroke-width="4.5" stroke-linecap="round"/>
+<!-- editing timeline -->
+<rect x="173" y="384" width="514" height="31" rx="4" fill="#fafaff" stroke="#c7cbe7" stroke-width="1.5"/>
+<g fill="#a2aedc"><rect x="185" y="393" width="102" height="12" rx="3"/><rect x="292" y="393" width="73" height="12" rx="3"/><rect x="370" y="393" width="128" height="12" rx="3"/><rect x="504" y="393" width="71" height="12" rx="3"/><rect x="581" y="393" width="93" height="12" rx="3"/></g>
+<path d="M434 386v27" stroke="#4655a0" stroke-width="2"/>
+
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-labelledby="title desc">
+<title id="title">IT system redesign</title><desc id="desc">Conceptual brochure and a 3D-printed system model on a build platform; not the actual prototype geometry.</desc>
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d2c5e8" stroke-width="1"/></pattern>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#a994cf"/></pattern>
+</defs>
+<rect width="860" height="500" fill="#ede6f7"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="711" cy="126" r="102" fill="#ded0ee" stroke="#a994cf" stroke-width="1.5"/>
+<circle cx="711" cy="126" r="77" fill="none" stroke="#a994cf" stroke-width="1.5"/>
+<rect x="44" y="349" width="144" height="101" fill="url(#dots)" opacity=".72"/>
+<rect x="144" y="63" width="586" height="400" rx="13" fill="#654d91" opacity=".14"/>
+<rect x="137" y="51" width="586" height="400" rx="13" fill="#fdfaff" stroke="#a994cf" stroke-width="2"/>
+<path d="M138 105h584" stroke="#d2c5e8" stroke-width="2"/>
+<g fill="#b49dd5"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="116" height="12" rx="6" fill="#eee7f7"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#eee7f7"/>
+<path d="M642 78h39" stroke="#a994cf" stroke-width="3" stroke-linecap="round"/>
+
+<rect x="160" y="124" width="540" height="306" rx="8" fill="#eee7f7" stroke="#d2c5e8" stroke-width="1.5"/>
+<!-- folded brochure -->
+<rect x="188" y="148" width="231" height="234" rx="4" fill="#654d91" opacity=".13" transform="rotate(-4 304 265)"/>
+<path d="M179 145L257 158 336 137 414 151V382l-78-14-79 20-78-13z" fill="#fdfaff" stroke="#a994cf" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M257 158v230M336 137v231" stroke="#d2c5e8" stroke-width="1.7"/>
+<path d="M187 164l62 10v76l-62-10z" fill="#654d91"/>
+<path d="M201 225v-28h31v33m-26-14h21" fill="none" stroke="#fdfaff" stroke-width="2"/>
+<path d="M266 175l61-17v83l-61 16z" fill="#ded0ee"/>
+<path d="M275 237v-32l17-9v24l18-7v-23" fill="none" stroke="#654d91" stroke-width="2" stroke-linejoin="round"/>
+<path d="M344 159l61 11v75l-61-11z" fill="#b49dd5"/>
+<circle cx="375" cy="203" r="17" fill="#fdfaff"/>
+<path d="M367 203l6 6 10-13" fill="none" stroke="#654d91" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="none" stroke="#b49dd5" stroke-width="3" stroke-linecap="round">
+<path d="M188 272l55 9M188 289l47 8M188 306l55 9M188 323l40 7"/>
+<path d="M269 271l53-14M269 288l45-12M269 305l53-14M269 322l36-10"/>
+<path d="M346 270l54 10M346 287l45 8M346 304l54 10M346 321l41 8"/>
+</g>
+<!-- Isometric build plate and conceptual 3D model -->
+<rect x="433" y="137" width="254" height="276" rx="7" fill="#fdfaff" stroke="#d2c5e8" stroke-width="1.5"/>
+<path d="M450 172V383H672V172M450 172H672" fill="none" stroke="#a994cf" stroke-width="2"/>
+<path d="M463 357l95-51 103 51-95 41z" fill="#ded0ee" stroke="#a994cf" stroke-width="1.5" stroke-linejoin="round"/>
+<g fill="none" stroke="#b49dd5" stroke-width="1"><path d="M481 347l102 42M498 338l102 42M515 329l102 42M532 320l102 42M482 366l93-48M504 375l93-48M526 384l93-48M548 393l93-48"/></g>
+<path d="M495 275l58-32 64 30-59 34z" fill="#eee7f7" stroke="#654d91" stroke-width="2" stroke-linejoin="round"/>
+<path d="M495 275v72l63 31v-71z" fill="#b49dd5" stroke="#654d91" stroke-width="2" stroke-linejoin="round"/>
+<path d="M558 307v71l59-31v-74z" fill="#a994cf" stroke="#654d91" stroke-width="2" stroke-linejoin="round"/>
+<path d="M510 273l43-23 48 23-43 25z" fill="#fdfaff" stroke="#654d91" stroke-width="1.5"/>
+<g stroke="#fdfaff" opacity=".6" stroke-width="1"><path d="M501 297l51 25M501 313l51 25M501 329l51 25M564 323l47-25M564 338l47-25M564 353l47-25"/></g>
+<path d="M532 173h53v18h-53zM548 191h21v25l-10 12-11-12z" fill="#654d91" stroke="#654d91" stroke-linejoin="round"/>
+<path d="M559 228v15" stroke="#a994cf" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="465" y="149" width="61" height="7" rx="3" fill="#b49dd5"/><rect x="638" y="148" width="26" height="9" rx="3" fill="#ded0ee"/>
+
+</svg>

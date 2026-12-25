@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-labelledby="title desc">
+<title id="title">Brand visual communication</title><desc id="desc">Conceptual editorial layout connecting humanity and technology; not the original brand artwork.</desc>
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#b8caef" stroke-width="1"/></pattern>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#7494dc"/></pattern>
+</defs>
+<rect width="860" height="500" fill="#dce6ff"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="711" cy="126" r="102" fill="#c5d5fc" stroke="#7494dc" stroke-width="1.5"/>
+<circle cx="711" cy="126" r="77" fill="none" stroke="#7494dc" stroke-width="1.5"/>
+<rect x="44" y="349" width="144" height="101" fill="url(#dots)" opacity=".72"/>
+<rect x="144" y="63" width="586" height="400" rx="13" fill="#1936ae" opacity=".14"/>
+<rect x="137" y="51" width="586" height="400" rx="13" fill="#f8faff" stroke="#7494dc" stroke-width="2"/>
+<path d="M138 105h584" stroke="#b8caef" stroke-width="2"/>
+<g fill="#839ddd"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="116" height="12" rx="6" fill="#dce6fa"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#dce6fa"/>
+<path d="M642 78h39" stroke="#7494dc" stroke-width="3" stroke-linecap="round"/>
+
+<!-- Layout guides and editorial spread -->
+<rect x="161" y="124" width="538" height="306" rx="8" fill="#dce6fa" stroke="#b8caef" stroke-width="1.5"/>
+<rect x="180" y="141" width="388" height="276" rx="5" fill="#1936ae" opacity=".1"/>
+<rect x="173" y="134" width="388" height="276" rx="5" fill="#f8faff" stroke="#7494dc" stroke-width="1.5"/>
+<path d="M367 135v275" stroke="#b8caef" stroke-width="2"/>
+<!-- Human and technological language meet across the gutter -->
+<rect x="188" y="150" width="164" height="140" rx="3" fill="#c5d5fc"/>
+<circle cx="268" cy="197" r="37" fill="#f8faff" stroke="#1936ae" stroke-width="2"/>
+<path d="M251 201c0-22 16-31 30-28 12 3 18 15 14 26l8 10-11 4-3 14-20 1-15 16h-27l17-30z" fill="#1936ae" opacity=".87"/>
+<path d="M202 267h134M221 258V282M316 258V282" fill="none" stroke="#7494dc" stroke-width="1.5"/>
+<g fill="#1936ae"><rect x="189" y="310" width="131" height="9" rx="3"/><rect x="189" y="331" width="93" height="5" rx="2"/></g>
+<g fill="#839ddd"><rect x="189" y="348" width="145" height="5" rx="2"/><rect x="189" y="360" width="138" height="5" rx="2"/><rect x="189" y="372" width="119" height="5" rx="2"/></g>
+<rect x="383" y="150" width="163" height="140" rx="3" fill="#1936ae"/>
+<g fill="none" stroke="#c5d5fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="463" cy="215" r="29"/><circle cx="463" cy="215" r="12"/>
+ <path d="M463 186v-18h42v17M434 215h-30v35h22M463 244v30h50v-20M492 215h35v-23"/>
+</g>
+<g fill="#f8faff"><circle cx="505" cy="185" r="4"/><circle cx="426" cy="250" r="4"/><circle cx="513" cy="254" r="4"/><circle cx="527" cy="192" r="4"/><circle cx="463" cy="215" r="4"/></g>
+<g fill="#839ddd"><rect x="384" y="310" width="145" height="5" rx="2"/><rect x="384" y="323" width="132" height="5" rx="2"/><rect x="384" y="336" width="114" height="5" rx="2"/></g>
+<g fill="#1936ae"><rect x="384" y="357" width="110" height="8" rx="3"/><rect x="384" y="374" width="76" height="5" rx="2"/></g>
+<!-- Composition toolkit -->
+<rect x="578" y="134" width="104" height="276" rx="7" fill="#f8faff" stroke="#b8caef" stroke-width="1.5"/>
+<g><rect x="593" y="151" width="74" height="40" rx="4" fill="#1936ae"/><rect x="593" y="200" width="74" height="34" rx="4" fill="#839ddd"/><rect x="593" y="243" width="74" height="34" rx="4" fill="#c5d5fc"/></g>
+<circle cx="630" cy="329" r="23" fill="none" stroke="#1936ae" stroke-width="2"/>
+<path d="M597 329h66M630 296v66" stroke="#7494dc" stroke-width="1.4"/>
+<rect x="593" y="381" width="74" height="6" rx="3" fill="#839ddd"/>
+
+</svg>

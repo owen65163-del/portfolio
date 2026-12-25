@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-labelledby="title desc">
+<title id="title">Design thinking process</title><desc id="desc">A conceptual diverge–converge workflow connecting user interviews, exploration, prototype development and testing.</desc>
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d2c5e8" stroke-width="1"/></pattern>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#a994cf"/></pattern>
+</defs>
+<rect width="860" height="500" fill="#ede6f7"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="711" cy="126" r="102" fill="#ded0ee" stroke="#a994cf" stroke-width="1.5"/>
+<circle cx="711" cy="126" r="77" fill="none" stroke="#a994cf" stroke-width="1.5"/>
+<rect x="44" y="349" width="144" height="101" fill="url(#dots)" opacity=".72"/>
+<rect x="144" y="63" width="586" height="400" rx="13" fill="#654d91" opacity=".14"/>
+<rect x="137" y="51" width="586" height="400" rx="13" fill="#fdfaff" stroke="#a994cf" stroke-width="2"/>
+<path d="M138 105h584" stroke="#d2c5e8" stroke-width="2"/>
+<g fill="#b49dd5"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="116" height="12" rx="6" fill="#eee7f7"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#eee7f7"/>
+<path d="M642 78h39" stroke="#a994cf" stroke-width="3" stroke-linecap="round"/>
+
+<rect x="161" y="124" width="538" height="306" rx="8" fill="#eee7f7" stroke="#d2c5e8" stroke-width="1.5"/>
+<rect x="174" y="138" width="513" height="207" rx="7" fill="#fdfaff" stroke="#d2c5e8" stroke-width="1.5"/>
+<g fill="none" stroke="#d2c5e8" stroke-dasharray="4 5"><path d="M205 242h450M316 152v178M544 152v178"/></g>
+<!-- two diverge/converge diamonds -->
+<path d="M199 242l110-80 114 80-114 80z" fill="#ded0ee" stroke="#654d91" stroke-width="2" stroke-linejoin="round"/>
+<path d="M423 242l114-80 115 80-115 80z" fill="#b49dd5" opacity=".72" stroke="#654d91" stroke-width="2" stroke-linejoin="round"/>
+<g fill="none" stroke="#fdfaff" stroke-width="2"><path d="M208 242l101-63 105 63-105 64z"/><path d="M432 242l105-63 106 63-106 64z"/></g>
+<g stroke="#654d91" stroke-width="2" fill="#fdfaff">
+<circle cx="199" cy="242" r="15"/><circle cx="423" cy="242" r="15"/><circle cx="652" cy="242" r="15"/>
+</g>
+<g fill="#654d91"><circle cx="199" cy="242" r="5"/><circle cx="423" cy="242" r="5"/></g>
+<path d="M646 242l5 5 8-10" fill="none" stroke="#654d91" stroke-width="2.5" stroke-linecap="round"/>
+<!-- supporting idea clusters -->
+<g fill="#fdfaff" stroke="#a994cf" stroke-width="1.5">
+<circle cx="269" cy="215" r="9"/><circle cx="300" cy="194" r="9"/><circle cx="337" cy="221" r="9"/><circle cx="283" cy="266" r="9"/><circle cx="330" cy="279" r="9"/>
+<rect x="486" y="203" width="28" height="21" rx="3"/><rect x="527" y="190" width="28" height="21" rx="3"/><rect x="566" y="218" width="28" height="21" rx="3"/><rect x="505" y="260" width="28" height="21" rx="3"/><rect x="550" y="273" width="28" height="21" rx="3"/>
+</g>
+<!-- interview / prototype / evaluate icons -->
+<g fill="#fdfaff" stroke="#d2c5e8" stroke-width="1.5"><rect x="174" y="358" width="158" height="56" rx="5"/><rect x="351" y="358" width="158" height="56" rx="5"/><rect x="529" y="358" width="158" height="56" rx="5"/></g>
+<g stroke="#654d91" stroke-width="2" fill="none" stroke-linejoin="round">
+<path d="M188 370h37v20h-22l-9 7v-7h-6z"/><path d="M195 378h21M195 383h13"/>
+<rect x="365" y="369" width="38" height="31" rx="3"/><path d="M365 377h38M371 382h11v12h-11zM387 382h10M387 389h10"/>
+<circle cx="555" cy="385" r="16"/><path d="M548 385l6 6 10-13"/>
+</g>
+<g fill="#b49dd5"><rect x="235" y="376" width="81" height="6" rx="2"/><rect x="235" y="390" width="58" height="4" rx="2"/><rect x="413" y="376" width="81" height="6" rx="2"/><rect x="413" y="390" width="58" height="4" rx="2"/><rect x="579" y="376" width="91" height="6" rx="2"/><rect x="579" y="390" width="64" height="4" rx="2"/></g>
+
+</svg>

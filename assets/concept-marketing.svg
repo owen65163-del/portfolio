@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-labelledby="title desc">
+<title id="title">Restaurant digital marketing</title><desc id="desc">Conceptual customer funnel for a milk-tea business, with interview notes and cost–profit considerations; no measured conversion values.</desc>
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e0c9aa" stroke-width="1"/></pattern>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#bb9871"/></pattern>
+</defs>
+<rect width="860" height="500" fill="#f3e5d1"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="711" cy="126" r="102" fill="#ecd7b9" stroke="#bb9871" stroke-width="1.5"/>
+<circle cx="711" cy="126" r="77" fill="none" stroke="#bb9871" stroke-width="1.5"/>
+<rect x="44" y="349" width="144" height="101" fill="url(#dots)" opacity=".72"/>
+<rect x="144" y="63" width="586" height="400" rx="13" fill="#895b37" opacity=".14"/>
+<rect x="137" y="51" width="586" height="400" rx="13" fill="#fffaf2" stroke="#bb9871" stroke-width="2"/>
+<path d="M138 105h584" stroke="#e0c9aa" stroke-width="2"/>
+<g fill="#c5a278"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="116" height="12" rx="6" fill="#f6e8d6"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#f6e8d6"/>
+<path d="M642 78h39" stroke="#bb9871" stroke-width="3" stroke-linecap="round"/>
+
+<rect x="160" y="124" width="540" height="306" rx="8" fill="#f6e8d6" stroke="#e0c9aa" stroke-width="1.5"/>
+<!-- marketing funnel -->
+<rect x="174" y="137" width="321" height="278" rx="6" fill="#fffaf2" stroke="#bb9871" stroke-width="1.5"/>
+<g fill="#895b37"><rect x="190" y="154" width="121" height="8" rx="3"/></g>
+<g stroke="#fffaf2" stroke-width="2" stroke-linejoin="round">
+<path d="M199 183h273l-31 49H230z" fill="#ecd7b9"/>
+<path d="M233 239h205l-27 49H260z" fill="#c5a278"/>
+<path d="M263 295h145l-30 48h-85z" fill="#bb9871"/>
+<path d="M296 350h79l-10 39h-59z" fill="#895b37"/>
+</g>
+<g stroke="#895b37" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="335" cy="204" r="8"/><path d="M326 218q9-12 18 0M328 256h14l4 12h-22zM329 256v-5q6-7 12 0v5"/></g>
+<g stroke="#fffaf2" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M327 315h17l-3 17h-11zM325 315h21M335 315v-7l7-5"/><path d="M329 369l5 5 10-12"/></g>
+<g fill="#c5a278"><rect x="191" y="397" width="70" height="5" rx="2"/><rect x="270" y="397" width="51" height="5" rx="2"/></g>
+<!-- contextual study cards -->
+<rect x="508" y="137" width="179" height="121" rx="6" fill="#fffaf2" stroke="#e0c9aa" stroke-width="1.5"/>
+<circle cx="545" cy="183" r="26" fill="#ecd7b9"/>
+<path d="M530 174h30l-4 28h-22zM528 174h34M543 174v-13l12-8" fill="none" stroke="#895b37" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#895b37"><circle cx="539" cy="193" r="2"/><circle cx="546" cy="197" r="2"/><circle cx="553" cy="191" r="2"/></g>
+<g fill="#895b37"><rect x="581" y="159" width="86" height="7" rx="3"/></g>
+<g fill="#c5a278"><rect x="581" y="176" width="80" height="5" rx="2"/><rect x="581" y="187" width="65" height="5" rx="2"/><rect x="522" y="224" width="148" height="5" rx="2"/><rect x="522" y="237" width="115" height="5" rx="2"/></g>
+<rect x="508" y="270" width="179" height="145" rx="6" fill="#fffaf2" stroke="#e0c9aa" stroke-width="1.5"/>
+<g fill="#895b37"><rect x="522" y="286" width="103" height="7" rx="3"/></g>
+<g stroke="#bb9871" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M524 345h147M524 345v-37M524 378h147M524 378v-19"/></g>
+<g fill="#c5a278"><rect x="534" y="327" width="18" height="18" rx="2"/><rect x="563" y="317" width="18" height="28" rx="2"/><rect x="592" y="304" width="18" height="41" rx="2"/><rect x="621" y="315" width="18" height="30" rx="2"/></g>
+<path d="M531 371l24-8 25 6 20-11 19 6 36-9" stroke="#895b37" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="522" y="395" width="83" height="5" rx="2" fill="#c5a278"/>
+
+</svg>
