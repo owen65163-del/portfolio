@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">Mississauga Recreation and Sports redesign</title>
+<desc id="desc">Conceptual browser interface with four top-level categories and two navigation paths, Swimming and Find a Facility, both leading to Indoor Pools.</desc>
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#bed4e3" stroke-width="1"/></pattern>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#7faabc"/></pattern>
+ <marker id="arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0l7 3.5L0 7z" fill="#266b82"/></marker>
+</defs>
+<rect width="860" height="500" fill="#dfeaf3"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="711" cy="126" r="102" fill="#cbdfe9" stroke="#81adbf" stroke-width="1.5"/>
+<circle cx="711" cy="126" r="77" fill="none" stroke="#81adbf" stroke-width="1.5"/>
+<rect x="44" y="349" width="144" height="101" fill="url(#dots)" opacity=".72"/>
+<rect x="144" y="63" width="586" height="400" rx="13" fill="#266b82" opacity=".13"/>
+<rect x="137" y="51" width="586" height="400" rx="13" fill="#f8fcfe" stroke="#81adbf" stroke-width="2"/>
+<path d="M138 105h584" stroke="#bed4e3" stroke-width="2"/>
+<g fill="#a2c1d2"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="116" height="12" rx="6" fill="#dcebf2"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#dcebf2"/><path d="M642 78h39" stroke="#81adbf" stroke-width="3" stroke-linecap="round"/>
+<rect x="160" y="124" width="540" height="306" rx="8" fill="#e8f1f6" stroke="#bed4e3" stroke-width="1.5"/>
+<!-- four categories in one consistent navigation tier -->
+<g stroke="#9ebfce" stroke-width="1.5">
+ <rect x="173" y="137" width="123" height="89" rx="6" fill="#f6fbfd"/>
+ <rect x="303" y="137" width="123" height="89" rx="6" fill="#f6fbfd"/>
+ <rect x="433" y="137" width="123" height="89" rx="6" fill="#f6fbfd"/>
+ <rect x="563" y="137" width="123" height="89" rx="6" fill="#f6fbfd"/>
+</g>
+<g stroke="#266b82" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <!-- activity ball -->
+ <circle cx="234.5" cy="169" r="17"/>
+ <path d="M218 169h33M234.5 152c-9 8-9 26 0 34m0-34c9 8 9 26 0 34M222 157l25 25"/>
+ <!-- facility -->
+ <path d="M347 183v-25l17.5-11 17.5 11v25m-32-20h29m-35 20h41m-26 0v-13h11v13m-20-15h5m17 0h5"/>
+ <!-- camp tent -->
+ <path d="M474 182l20.5-33 20.5 33zM485 182l9.5-17 9.5 17M494.5 149v-5"/>
+ <!-- membership card -->
+ <rect x="603" y="154" width="43" height="30" rx="4"/>
+ <circle cx="615" cy="164" r="4"/><path d="M608 175c2-6 12-6 14 0m5-11h13m-13 7h11"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#266b82" text-anchor="middle">
+ <text x="234.5" y="210">Programs</text><text x="364.5" y="210">Facilities</text><text x="494.5" y="210">Camps</text><text x="624.5" y="210">Memberships</text>
+</g>
+<!-- two complementary ways to reach a shared page -->
+<rect x="173" y="240" width="513" height="177" rx="6" fill="#f8fcfe" stroke="#bed4e3" stroke-width="1.5"/>
+<g fill="#e0eef3" stroke="#81adbf" stroke-width="1.5">
+ <rect x="187" y="255" width="159" height="62" rx="6"/>
+ <rect x="187" y="340" width="159" height="62" rx="6"/>
+</g>
+<g fill="#266b82" font-family="Arial, sans-serif" font-size="14" font-weight="700">
+ <text x="233" y="278">Programs</text><text x="233" y="296" font-size="12" font-weight="400">Swimming</text>
+ <text x="233" y="363">Facilities</text><text x="233" y="381" font-size="12" font-weight="400">Find a facility</text>
+</g>
+<g stroke="#266b82" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M200 285q5-6 10 0t10 0m-20 7q5-6 10 0t10 0m-15-13 5-9 9 7"/>
+ <path d="M200 375v-17l10-7 10 7v17zm6 0v-8h8v8"/>
+</g>
+<path d="M346 286h69q8 0 8 8v27q0 8 8 8h72" stroke="#266b82" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M346 371h69q8 0 8-8v-26q0-8 8-8" stroke="#266b82" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="423" cy="329" r="4.5" fill="#266b82"/>
+<rect x="518" y="261" width="153" height="135" rx="9" fill="#d1e6ed" stroke="#81adbf" stroke-width="1.5"/>
+<circle cx="594.5" cy="305" r="28" fill="#f8fcfe" stroke="#266b82" stroke-width="2"/>
+<g stroke="#266b82" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M576 306q6-6 12 0t12 0t12 0M576 316q6-6 12 0t12 0t12 0m-29-16v-10q0-7 6-7t6 7m1 11v-11q0-7 6-7t6 7"/>
+</g>
+<text x="594.5" y="354" fill="#266b82" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="700">Indoor Pools</text>
+<path d="M584 374l7 7 13-14" fill="none" stroke="#266b82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

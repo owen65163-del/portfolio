@@ -100,3 +100,29 @@
   .interactive-case .workflow-list li { padding-left: 3.15rem; }
   .interactive-case .workflow-list li::before { left: .7rem; width: 1.65rem; height: 1.65rem; }
 }
+
+
+/* Evidence-led case-study additions, using the existing portfolio design system. */
+.case-evidence .evidence-intro { color: var(--muted); margin-bottom: .85rem; line-height: 1.65; }
+.evidence-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: .65rem;
+  margin: 0;
+}
+.evidence-metrics > div {
+  display: grid; align-content: start; gap: .45rem;
+  min-width: 0;
+  padding: .9rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+}
+.evidence-metrics dt { font-size: .875rem; color: var(--muted); font-weight: 700; }
+.evidence-metrics dd { margin: 0; display: grid; gap: .2rem; }
+.evidence-metrics dd strong { color: var(--accent); font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+.evidence-metrics dd span { color: var(--muted); font-size: .82rem; }
+.decision-list { display: grid; gap: .65rem; }
+.decision-card { padding: 1rem 1.1rem; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; background: var(--surface); }
+.decision-card h3 { font-size: 1.07rem; line-height: 1.4; margin: 0 0 .5rem; }
+.decision-card p { margin: 0; color: var(--muted); line-height: 1.65; }
+.decision-card p + p { margin-top: .65rem; }
+:root[data-spacing="spacious"] .decision-card p { line-height: 2; word-spacing: .1em; }

@@ -3,12 +3,12 @@
 Updated static portfolio, ready for GitHub Pages. No build step, package installation, API key, or backend is needed.
 
 ## What changed
-- Added three projects to the Work index, ordered numerically from P1 to P10: P8 TreeTest Studio, P9 CardSort Studio, and P10 UTM Bike Share.
+- Added P11 Mississauga Recreation Redesign to the Work index, ordered numerically from P1 to P11. P11 includes an original concept illustration, a summary of the individual discovery study and team card sort/tree test, evidence-led design decisions, and the link to the coded project. The three source reports are not included.
 - All ten project entries (including both P4 parts) now share the same case-study layout: original vector concepts, a project summary and resource actions, a short research/design workflow, an overview, digital-literacy tools, context, and related projects.
 - Refined the P7 cover with evenly proportioned portrait frames; fixed all SVG cover ratios at 860 × 500 in both grid and list views.
 - Added eight vector concept illustrations for P1–P7 and P4 Part B, matching P8–P10; the Work index displays the same cover for each case.
 - Preserved the original documents, previews, video controls, and artwork; standardized the P10 subtitle as UTM, 2026.
-- Extended filtering, search, comparison, route aliases, glossary, and the project navigation series to support all ten projects.
+- Extended filtering, search, comparison, route aliases, glossary, and the project navigation series to support all eleven projects.
 - Restored the original home-page composition without a Recent work section; preserved the geometry loop, photo hover transitions, and other original visuals.
 - Fixed local file navigation and inlined the original navigation icons so they work without an HTTP origin.
 
