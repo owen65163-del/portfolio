@@ -7,18 +7,40 @@
   const root = document.documentElement;
   const byId = (id) => document.getElementById(id);
   const all = (selector) => Array.from(document.querySelectorAll(selector));
+  
+  // Explicit index.html links also work when opened directly from disk.
+  // Web servers already serve directory indexes, so preserve the original clean URLs online.
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    for (const link of all("a[href]")) {
+      const href = link.getAttribute("href");
+      if (/^(?:\.\.?\/)+[^?#]*index\.html$/.test(href)) {
+        link.setAttribute("href", href.slice(0, -"index.html".length));
+      }
+    }
+  }
   const preferenceKey = "hanwen-portfolio-display";
-  const defaultPreferences = { theme: "light", textSize: "100", spacing: false, motion: false, layout: "grid" };
+  const motionDefaultsVersion = 2;
+  const defaultPreferences = { theme: "light", textSize: "100", spacing: false, motion: "on", layout: "grid", motionDefaultsVersion };
 
   function restorePreferences() {
     try {
-      return { ...defaultPreferences, ...JSON.parse(localStorage.getItem(preferenceKey) || "{}") };
+      const parsed = JSON.parse(localStorage.getItem(preferenceKey) || "{}");
+      const saved = parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+      const restored = { ...defaultPreferences, ...saved };
+      // Earlier releases could save the old system default when other display settings changed.
+      // Upgrade that stale default once, but preserve explicitly reduced motion.
+      if (saved.motionDefaultsVersion !== motionDefaultsVersion) {
+        restored.motion = saved.motion === "reduce" || saved.motion === true ? "reduce" : "on";
+      }
+      restored.motionDefaultsVersion = motionDefaultsVersion;
+      return restored;
     } catch {
       return { ...defaultPreferences };
     }
   }
 
   const preferences = restorePreferences();
+  if (!["system", "on", "reduce"].includes(preferences.motion)) preferences.motion = defaultPreferences.motion;
   if (!["light", "dark", "contrast"].includes(preferences.theme)) preferences.theme = "light";
   if (!["100", "115", "130", "150"].includes(preferences.textSize)) preferences.textSize = "100";
   if (!["grid", "list"].includes(preferences.layout)) preferences.layout = "grid";
@@ -39,7 +61,7 @@
 
   function applyPreferences() {
     root.dataset.theme = preferences.theme;
-    root.dataset.motion = preferences.motion ? "reduce" : "system";
+    root.dataset.motion = preferences.motion;
     root.dataset.spacing = preferences.spacing ? "spacious" : "standard";
     root.style.fontSize = preferences.textSize + "%";
     if (grid) grid.dataset.layout = preferences.layout;
@@ -49,7 +71,7 @@
     settings.elements.theme.value = preferences.theme;
     settings.elements.textSize.value = preferences.textSize;
     settings.elements.spacing.checked = preferences.spacing;
-    settings.elements.motion.checked = preferences.motion;
+    settings.elements.motion.value = preferences.motion;
   }
 
   function bindDialog(dialog) {
@@ -71,7 +93,7 @@
     preferences.theme = settings.elements.theme.value;
     preferences.textSize = settings.elements.textSize.value;
     preferences.spacing = settings.elements.spacing.checked;
-    preferences.motion = settings.elements.motion.checked;
+    preferences.motion = settings.elements.motion.value;
     applyPreferences();
     savePreferences();
   });
@@ -95,6 +117,7 @@
     });
   }
   applyPreferences();
+  savePreferences(); // Persist the one-time migration, then honor future animation choices.
 
   function setupWork() {
     if (!grid) return;
@@ -334,11 +357,7 @@
   const geometryToggle = document.querySelector("[data-geometry-toggle]");
   if (geometryToggle) {
     const track = document.querySelector(".geometry-track");
-    const copy = track.firstElementChild.cloneNode(true);
-    copy.querySelector("pattern").id = "hero-dots-repeat";
-    copy.querySelector("rect").setAttribute("fill", "url(#hero-dots-repeat)");
-    track.append(copy);
-    track.dataset.moving = "";
+    // The second panel is already in the HTML, so the loop works immediately from disk.
     geometryToggle.hidden = false;
     geometryToggle.addEventListener("click", () => {
       const paused = track.toggleAttribute("data-paused");
@@ -506,7 +525,8 @@
   function redirectLegacyLink() {
     const route = routeFromHash();
     if (route !== "home" && Object.hasOwn(routes.paths, route)) {
-      const destination = new URL(routes.paths[route], siteBase);
+      const path = routes.paths[route];
+      const destination = new URL(location.protocol === "file:" ? path + "index.html" : path, siteBase);
       destination.search = location.search;
       location.replace(destination.href);
     }
