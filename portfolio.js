@@ -133,7 +133,7 @@
       const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
       let visible = 0;
       for (const card of cards) {
-        const matchesCategory = category === "all" || card.dataset.category === category;
+        const matchesCategory = category === "all" || card.dataset.category.split(/\s+/).includes(category);
         const matchesYear = year.value === "all" || card.dataset.year === year.value;
         const searchable = card.dataset.search.toLowerCase();
         card.hidden = !matchesCategory || !matchesYear || terms.some((term) => !searchable.includes(term));
@@ -398,20 +398,16 @@
     const videoLabel = document.querySelector("[data-video-label]");
     const videoStatus = byId("video-status");
     const videoScreen = byId("project-player");
-    const videoPoster = videoScreen.querySelector("img");
-    const onlineVideo = document.querySelector("[data-online-player]");
-    const webOrigin = (location.protocol === "https:" || location.protocol === "http:") && window.origin !== "null";
+    const webOrigin = (location.protocol === "https:" || location.protocol === "http:") && location.origin !== "null" && window.origin !== "null";
     let frame = null;
     let player = null;
     let playerTimeout = 0;
     let youtubeAPI;
 
-    if (webOrigin) {
-      videoToggle.hidden = false;
-    } else if (root.dataset.siteUrl) {
-      onlineVideo.href = new URL(onlineVideo.dataset.onlinePath, root.dataset.siteUrl).href;
-      onlineVideo.hidden = false;
-    }
+    // Always keep the action on the current page, including local-file previews.
+    // There is no poster or iframe until the visitor deliberately opens the player.
+    videoToggle.hidden = false;
+    videoScreen.hidden = true;
 
     function reportVideo(message) {
       videoStatus.textContent = message;
@@ -444,9 +440,10 @@
       }
       frame?.remove();
       frame = null;
-      videoPoster.hidden = false;
+      videoScreen.replaceChildren();
+      videoScreen.hidden = true;
       videoToggle.setAttribute("aria-expanded", "false");
-      videoLabel.textContent = "Play project video";
+      videoLabel.textContent = "Play on the portfolio site";
       reportVideo("");
     }
 
@@ -458,20 +455,29 @@
         playsinline: "1",
         rel: "0",
         cc_load_policy: "1",
-        enablejsapi: "1",
-        origin: location.origin,
       }).toString();
-      current.title = "YouTube video: CCT314 GroupProject";
+      // YouTube's API origin must be a real HTTP(S) origin, not file:// or "null".
+      if (webOrigin) {
+        url.searchParams.set("enablejsapi", "1");
+        url.searchParams.set("origin", location.origin);
+      }
+      current.title = "Asian Beauty Representation Analysis — project video";
       current.referrerPolicy = "strict-origin-when-cross-origin";
       current.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen";
       current.allowFullscreen = true;
       current.src = url.href;
       frame = current;
-      videoPoster.hidden = true;
-      videoScreen.append(current);
+      videoScreen.replaceChildren(current);
+      videoScreen.hidden = false;
       videoToggle.setAttribute("aria-expanded", "true");
       videoLabel.textContent = "Close video player";
       reportVideo("Loading the YouTube player…");
+      if (!webOrigin) {
+        // A directly opened file can lack the HTTP referrer required by YouTube.
+        // Keep the inline preview here; never redirect automatically.
+        reportVideo("If YouTube blocks playback in this local-file preview, open the portfolio through GitHub Pages or a local HTTP server.");
+        return;
+      }
       playerTimeout = window.setTimeout(() => {
         if (frame === current) reportVideo("The player is taking longer to load. You can also watch the project video on YouTube.");
       }, 12000);
@@ -491,7 +497,7 @@
                 100: "YouTube says this video is unavailable. Try the original YouTube link for more details.",
                 101: "YouTube has disabled embedding for this video. Watch the project video on YouTube.",
                 150: "YouTube has disabled embedding for this video. Watch the project video on YouTube.",
-                153: "YouTube could not verify this page. Watch on YouTube or open the portfolio in its own browser tab.",
+                153: "YouTube could not verify this page. Try opening the portfolio through GitHub Pages or a local HTTP server, or use the YouTube link.",
               };
               reportVideo(messages[event.data] || "YouTube could not play this video here. You can open the original on YouTube.");
             },

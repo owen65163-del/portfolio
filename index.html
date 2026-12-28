@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Hanwen Zhang’s portfolio of policy analysis, data visualization, UX research, design, and media projects.">
+  <meta name="description" content="Hanwen Zhang’s portfolio focused on market research and user experience, including data analysis, policy research, design, and media projects.">
   <title>Hanwen Zhang — Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="./assets/portfolio-logo.svg">
   <link rel="stylesheet" href="./styles.css">
@@ -23,6 +23,10 @@
         <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2 M3 13h18 M10 13v2h4v-2"></path></svg>
         <span class="nav-label">Work</span>
       </a>
+      <a href="./credentials/index.html" data-nav="credentials">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="15" rx="2"></rect><path d="M7 7h10M7 10h10M7 13h4"></path><circle cx="15.5" cy="15" r="2.5"></circle><path d="M14 17v4l1.5-1 1.5 1v-4"></path></svg>
+        <span class="nav-label">Credentials</span>
+      </a>
       <a href="./my-story/index.html" data-nav="story">
         <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="4"></circle><path d="M4 21v-1a8 8 0 0 1 16 0v1"></path></svg>
         <span class="nav-label">My Story</span>
@@ -36,11 +40,12 @@
   </div>
 </header>
 <main id="main-content" tabindex="-1">
-<section class="hero page-width" id="home" data-page-view data-title="Portfolio" aria-labelledby="home-title">
+<div id="home" data-page-view data-title="Portfolio">
+  <section class="hero page-width home-hero" aria-labelledby="home-title">
     <div class="hero-copy">
       <p class="eyebrow hero-kicker"><span aria-hidden="true"></span>Portfolio</p>
       <h1 id="home-title" tabindex="-1">Hanwen <em>Zhang</em><span class="name-period" aria-hidden="true">.</span></h1>
-      <p class="hero-subtitle">Policy analysis and data visualization</p>
+      <p class="hero-subtitle">Market Research &amp; User Experience</p>
       <div class="button-row hero-actions">
         <a class="button primary" href="./work/index.html">
           <svg class="hero-action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2 M3 13h18 M10 13v2h4v-2"></path></svg>
@@ -59,7 +64,48 @@
       <div class="hero-photo"><img src="./assets/hanwen-portrait.jpg" alt="Hanwen Zhang in profile looking to the right" width="600" height="800" loading="eager" decoding="async" fetchpriority="high"></div>
       <div class="hero-collage"><img src="./assets/seated-collage.png" alt="Cutout collage of Hanwen sitting with his knees raised" width="800" height="694" loading="eager" decoding="async"></div>
     </figure>
-    <div class="geometry-band">
+  </section>
+  <section class="featured-projects" id="featured-projects" aria-labelledby="featured-title">
+    <div class="page-width">
+      <h2 id="featured-title">Featured projects<span aria-hidden="true">.</span></h2>
+      <ul class="project-grid featured-grid" role="list">
+        <li class="project-card featured-card">
+          <a class="project-link featured-link" href="./work/p13/index.html" aria-labelledby="featured-code-p13 featured-title-p13" aria-describedby="featured-summary-p13">
+            <div class="featured-art"><img src="./assets/half-magic-campaign.svg" width="860" height="500" alt="" loading="lazy" decoding="async"></div>
+            <div class="card-copy featured-copy">
+              <p class="card-meta featured-meta"><span>Market &amp; Consumer Research</span><span class="featured-code" id="featured-code-p13">P13</span></p>
+              <h3 id="featured-title-p13">Half Magic Beauty: Marketing Communications Campaign</h3>
+              <p class="featured-summary" id="featured-summary-p13">Competitor analysis, audience segmentation and campaign strategy.</p>
+            </div>
+          </a>
+        </li>
+        <li class="project-card featured-card">
+          <a class="project-link featured-link" href="./work/p11/index.html" aria-labelledby="featured-code-p11 featured-title-p11" aria-describedby="featured-summary-p11">
+            <div class="featured-art"><img src="./assets/recreation-redesign.svg" width="860" height="500" alt="" loading="lazy" decoding="async"></div>
+            <div class="card-copy featured-copy">
+              <p class="card-meta featured-meta"><span>UX Research &amp; Design</span><span class="featured-code" id="featured-code-p11">P11</span></p>
+              <h3 id="featured-title-p11">Mississauga Recreation Redesign</h3>
+              <p class="featured-summary" id="featured-summary-p11">User research, card sorting, tree testing and a redesigned prototype.</p>
+            </div>
+          </a>
+        </li>
+        <li class="project-card featured-card">
+          <a class="project-link featured-link" href="./work/p12/index.html" aria-labelledby="featured-code-p12 featured-title-p12" aria-describedby="featured-summary-p12">
+            <div class="featured-art"><img src="./assets/eco411-econometrics.svg" width="860" height="500" alt="" loading="lazy" decoding="async"></div>
+            <div class="card-copy featured-copy">
+              <p class="card-meta featured-meta"><span>Data &amp; Policy Research</span><span class="featured-code" id="featured-code-p12">P12</span></p>
+              <h3 id="featured-title-p12">Female Secondary School Enrollment and Adolescent Fertility</h3>
+              <p class="featured-summary" id="featured-summary-p12">R-based econometric modeling of international panel data.</p>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <div class="featured-actions">
+        <a class="button primary" href="./work/index.html">View all 14 projects <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+    <div class="geometry-band page-width home-geometry">
       <div class="geometry-window" aria-hidden="true">
         <div class="geometry-track" data-moving>
     <svg class="hero-geometry" viewBox="0 0 1240 176" aria-hidden="true" focusable="false">
@@ -108,13 +154,13 @@
       </div>
       <button class="button outline geometry-toggle" type="button" data-geometry-toggle hidden>Pause animation</button>
     </div>
-</section>
+</div>
 </main>
 <footer class="site-footer">
   <div class="page-width">
     <div class="footer-top">
       <p>Hanwen Zhang <span aria-hidden="true">/</span> Portfolio</p>
-      <nav aria-label="Footer navigation"><a href="./work/index.html">Project index</a><a href="./contact/index.html">Contact Hanwen</a><a href="#page-top">Back to top</a></nav>
+      <nav aria-label="Footer navigation"><a href="./work/index.html">Project index</a><a href="./credentials/index.html">Credentials</a><a href="./contact/index.html">Contact Hanwen</a><a href="#page-top">Back to top</a></nav>
     </div>
     <details class="glossary" id="glossary"><summary>Portfolio glossary</summary><dl><div><dt>UTM</dt><dd>University of Toronto Mississauga.</dd></div><div><dt>Policy brief</dt><dd>A short document that gives decision-makers the evidence they need about a policy issue.</dd></div><div><dt>Data visualization</dt><dd>Showing information using charts, maps or other graphics.</dd></div><div><dt>Secondary data</dt><dd>Information already collected by another person or organization.</dd></div><div><dt>Empirical research</dt><dd>Research based on what people observe, measure or test.</dd></div><div><dt>Qualitative and quantitative analysis</dt><dd>Studying descriptions or experiences, and studying numbers or measurements.</dd></div><div><dt>ArcGIS</dt><dd>Software for making maps and studying information about places.</dd></div><div><dt>Design thinking</dt><dd>A way to understand what users need, try ideas and test them with users.</dd></div><div><dt>Marketing funnel</dt><dd>The steps a customer takes from first hearing about a business to buying from it.</dd></div><div><dt>K-pop</dt><dd>Korean popular music.</dd></div><div><dt>Michel Foucault</dt><dd>A French thinker whose work examined how ideas, institutions and power shape society.</dd></div><div><dt>Aesthetic fluidity</dt><dd>The way ideas about beauty and style can change across communities or over time.</dd></div><div><dt>Information architecture</dt><dd>Organizing and labelling information so people can find what they need.</dd></div><div><dt>Tree testing</dt><dd>Testing whether people can find information using only a website’s navigation structure.</dd></div><div><dt>Card sorting</dt><dd>Grouping information to learn how people expect it to be organized.</dd></div><div><dt>UX</dt><dd>User experience: how a person understands and uses a product or service.</dd></div></dl></details>
     <p class="footer-credit">Designed &amp; Built by Hanwen Zhang © 2026</p>
@@ -143,7 +189,7 @@
     <button class="button outline" type="reset">Reset display settings</button>
   </form>
 </dialog>
-<script type="application/json" id="portfolio-routes">{"paths":{"home":"","work":"work/","story":"my-story/","contact":"contact/","project-p1":"work/p1/","project-p2":"work/p2/","project-p3":"work/p3/","project-p4":"work/p4/","project-p5":"work/p5/","project-p6":"work/p6/","project-p7":"work/p7/","project-p4-part-b":"work/p4/part-b/","project-p8":"work/p8/","project-p9":"work/p9/","project-p10":"work/p10/","project-p11":"work/p11/"},"aliases":{"portfolio-main":"home","portfolio-main2":"work","portfolio-main3":"work","portfolio-mystory":"story","portfolio-p1":"project-p1","portfolio-p2":"project-p2","portfolio-p3":"project-p3","portfolio-p4":"project-p4","portfolio-p5":"project-p5","portfolio-p6":"project-p6","portfolio-p7":"project-p7","portfolio-p4-part-b":"project-p4-part-b","portfolio-p8":"project-p8","portfolio-p9":"project-p9","portfolio-p10":"project-p10","portfolio-p11":"project-p11"}}</script>
+<script type="application/json" id="portfolio-routes">{"paths":{"home":"","work":"work/","story":"my-story/","contact":"contact/","project-p1":"work/p1/","project-p2":"work/p2/","project-p3":"work/p3/","project-p4":"work/p4/","project-p5":"work/p5/","project-p6":"work/p6/","project-p7":"work/p7/","project-p4-part-b":"work/p4/part-b/","project-p8":"work/p8/","project-p9":"work/p9/","project-p10":"work/p10/","project-p11":"work/p11/","project-p12":"work/p12/","project-p13":"work/p13/","credentials":"credentials/","project-p14":"work/p14/"},"aliases":{"portfolio-main":"home","portfolio-main2":"work","portfolio-main3":"work","portfolio-mystory":"story","portfolio-p1":"project-p1","portfolio-p2":"project-p2","portfolio-p3":"project-p3","portfolio-p4":"project-p4","portfolio-p5":"project-p5","portfolio-p6":"project-p6","portfolio-p7":"project-p7","portfolio-p4-part-b":"project-p4-part-b","portfolio-p8":"project-p8","portfolio-p9":"project-p9","portfolio-p10":"project-p10","portfolio-p11":"project-p11","portfolio-p12":"project-p12","portfolio-p13":"project-p13","portfolio-credentials":"credentials","portfolio-p14":"project-p14"}}</script>
 <script src="./portfolio.js" defer></script>
 </body>
 </html>

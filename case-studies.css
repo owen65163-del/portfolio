@@ -126,3 +126,4 @@
 .decision-card p { margin: 0; color: var(--muted); line-height: 1.65; }
 .decision-card p + p { margin-top: .65rem; }
 :root[data-spacing="spacious"] .decision-card p { line-height: 2; word-spacing: .1em; }
+.case-evidence .evidence-metrics + .prose { margin-top: .9rem; }

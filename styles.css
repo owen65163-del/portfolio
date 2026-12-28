@@ -623,7 +623,6 @@ section, [tabindex="-1"] { scroll-margin-top: 1.25rem; }
 .reading-panel .prose { padding-bottom: 1rem; }
 .media-shell, .document-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .video-screen { display: grid; place-items: center; position: relative; aspect-ratio: 16 / 9; min-height: 200px; border-top: 1px solid var(--line); background: #000; overflow: hidden; }
-.video-poster { width: 100%; height: 100%; position: absolute; object-fit: cover; }
 .video-screen iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; min-height: 200px; border: 0; }
 .video-screen iframe:focus-visible { outline-color: #fff; outline-offset: -5px; }
 .media-caption { padding: 1rem; }
@@ -763,7 +762,7 @@ section, [tabindex="-1"] { scroll-margin-top: 1.25rem; }
 @media (max-width: 48rem), (max-width: 64rem) and (max-height: 32rem) and (pointer: coarse) {
   :root {
     --gutter: clamp(1rem, 4vw, 1.75rem);
-    --mobile-nav-height: calc(3.875rem + env(safe-area-inset-bottom, 0px));
+    --mobile-nav-height: calc(4.25rem + env(safe-area-inset-bottom, 0px));
     scrollbar-gutter: auto;
     scroll-padding-block-end: var(--mobile-nav-height);
   }
@@ -782,7 +781,7 @@ section, [tabindex="-1"] { scroll-margin-top: 1.25rem; }
     z-index: 5;
     inset: auto 0 0;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     align-items: stretch;
     gap: .125rem;
     min-block-size: var(--mobile-nav-height);
@@ -900,3 +899,110 @@ section, [tabindex="-1"] { scroll-margin-top: 1.25rem; }
   .interactive-case .case-sidebar > section { margin-top: 0; }
   .interactive-case .case-sidebar { gap: 1.35rem; }
 }
+
+
+/* Credentials — reuse the portfolio's paper, card, typography and button system. */
+.credential-groups { display: grid; gap: clamp(2rem, 4vw, 3.25rem); }
+.credential-group { display: grid; gap: 1rem; }
+.credential-group > h2 {
+  font-size: clamp(1.45rem, 1.15rem + .75vw, 2rem);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+.credential-card {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: 1.15rem clamp(1.5rem, 3vw, 3rem);
+  padding: clamp(1.1rem, 2.7vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.credential-card:target { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 3px; }
+.credential-card-heading, .credential-learning, .credential-actions { min-width: 0; }
+.credential-card-heading { display: grid; gap: .65rem; }
+.credential-meta { justify-content: space-between; }
+.credential-card h3 {
+  font-size: clamp(1.35rem, 1.1rem + .75vw, 1.85rem);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+  text-wrap: pretty;
+}
+.credential-issuer { color: var(--muted); font-size: .96rem; font-weight: 650; }
+.credential-learning h4 { margin: 0 0 .5rem; font-size: 1rem; line-height: 1.3; }
+.credential-bullets { list-style: disc; padding-inline-start: 1.15rem; display: grid; gap: .6rem; }
+.credential-bullets li { overflow-wrap: anywhere; }
+.credential-related { margin-block-start: 1rem; font-size: .92rem; color: var(--muted); }
+.credential-related a { color: var(--accent); overflow-wrap: anywhere; }
+.credential-actions { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1rem; }
+.credential-verify { display: inline-flex; gap: .3rem; font-size: .94rem; font-weight: 700; padding: .5rem .2rem; }
+.credential-card .document-preview:not([hidden]) { margin-top: 1rem; }
+:root[data-spacing="spacious"] .credential-bullets { line-height: 2; word-spacing: .1em; }
+
+@media (max-width: 48rem), (max-width: 64rem) and (max-height: 32rem) and (pointer: coarse) {
+  .credential-card { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .credential-actions .button-row { align-items: stretch; }
+  .primary-nav a, .primary-nav .nav-home { font-size: .75rem; }
+}
+
+/* Distinguish professional work without changing the project grid layout. */
+.internship-label { color: var(--muted); font-size: .875rem; font-weight: 700; margin-inline-end: 2.35rem; }
+
+
+/* Home: the curated three-project section, with the original motion band below it. */
+.home-hero .hero-subtitle { max-width: 100%; }
+.featured-projects {
+  padding-block: clamp(1.65rem, 2.7vw, 2.4rem) clamp(1.8rem, 3vw, 2.6rem);
+  border-block: 1px solid var(--line);
+  background: var(--work);
+}
+.featured-projects h2 {
+  font-size: clamp(1.95rem, 1.25rem + 1.8vw, 2.85rem);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -.045em;
+  margin-block-end: 1.25rem;
+  text-wrap: pretty;
+}
+.featured-grid { align-items: stretch; gap: clamp(.8rem, 1.6vw, 1.4rem); }
+.featured-card .featured-art {
+  display: block;
+  background: var(--soft-accent);
+  aspect-ratio: 860 / 500;
+  overflow: hidden;
+}
+.featured-card .featured-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.featured-card .featured-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: .6rem;
+  padding: 1rem 1.05rem 1.15rem;
+}
+.featured-meta { flex-wrap: wrap; gap: .2rem .5rem; align-items: baseline; }
+.featured-code { color: var(--accent); font-weight: 750; white-space: nowrap; }
+.featured-card .featured-copy h3 { margin: 0; font-size: clamp(1.21rem, .94rem + .42vw, 1.5rem); letter-spacing: -.035em; line-height: 1.22; }
+.featured-summary { margin-block-start: auto; padding-block-start: .75rem; color: var(--muted); font-size: .91rem; line-height: 1.5; }
+.featured-actions { display: flex; justify-content: center; margin-block-start: 1.2rem; }
+.featured-actions .button { gap: .5rem; }
+.home-geometry { padding-block: .85rem 1.65rem; }
+@media (min-width: 64.01rem) {
+  .home-hero {
+    padding-block: clamp(2.5rem, 3.1vw, 3.4rem);
+  }
+  .home-hero h1 { font-size: clamp(4.6rem, 1.3rem + 6.6vw, 7.1rem); }
+  .home-hero .portrait-stage { aspect-ratio: 1.39; }
+}
+@media (max-width: 48rem) {
+  .featured-grid { grid-template-columns: minmax(0, 1fr); }
+  .featured-actions .button { width: 100%; }
+}
+:root[data-spacing="spacious"] .featured-summary { line-height: 1.85; }

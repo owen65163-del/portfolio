@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-labelledby="title desc">
+<title id="title">Half Magic Beauty marketing campaign strategy</title>
+<desc id="desc">Conceptual planning board with two audience segments, everyday, soft glam and full glam looks, and a multichannel measurement workflow. No measured campaign performance is depicted.</desc>
+<defs>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#decbdc" stroke-width="1"/></pattern>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#b792b7"/></pattern>
+</defs>
+<rect width="860" height="500" fill="#f1e6f0"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="711" cy="126" r="102" fill="#e9d5e5" stroke="#b792b7" stroke-width="1.5"/>
+<circle cx="711" cy="126" r="77" fill="none" stroke="#b792b7" stroke-width="1.5"/>
+<rect x="44" y="349" width="144" height="101" fill="url(#dots)" opacity=".72"/>
+<rect x="144" y="63" width="586" height="400" rx="13" fill="#805384" opacity=".14"/>
+<rect x="137" y="51" width="586" height="400" rx="13" fill="#fdfaff" stroke="#b792b7" stroke-width="2"/>
+<path d="M138 105h584" stroke="#decbdc" stroke-width="2"/>
+<g fill="#b792b7"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="116" height="12" rx="6" fill="#f1e6f0"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#f1e6f0"/>
+<path d="M642 78h39" stroke="#b792b7" stroke-width="3" stroke-linecap="round"/>
+<rect x="160" y="124" width="540" height="306" rx="8" fill="#f1e6f0" stroke="#decbdc" stroke-width="1.5"/>
+<!-- Two audience groups -->
+<rect x="174" y="137" width="179" height="221" rx="6" fill="#fdfaff" stroke="#b792b7" stroke-width="1.5"/>
+<rect x="190" y="153" width="97" height="8" rx="3" fill="#805384"/>
+<g fill="#f1e6f0" stroke="#decbdc"><rect x="188" y="176" width="151" height="76" rx="6"/><rect x="188" y="263" width="151" height="76" rx="6"/></g>
+<circle cx="218" cy="210" r="18" fill="#e4cee4"/>
+<circle cx="218" cy="297" r="18" fill="#e4cee4"/>
+<g fill="none" stroke="#805384" stroke-width="2.4" stroke-linecap="round">
+ <circle cx="218" cy="204" r="5.5"/><path d="M207 218q11-12 22 0"/>
+ <circle cx="218" cy="291" r="5.5"/><path d="M207 305q11-12 22 0"/>
+</g>
+<g fill="#805384"><rect x="246" y="191" width="72" height="7" rx="3"/><rect x="246" y="278" width="72" height="7" rx="3"/></g>
+<g fill="#b792b7"><rect x="246" y="207" width="77" height="5" rx="2"/><rect x="246" y="220" width="54" height="5" rx="2"/><rect x="246" y="294" width="77" height="5" rx="2"/><rect x="246" y="307" width="63" height="5" rx="2"/></g>
+<!-- Three levels of creative makeup -->
+<rect x="365" y="137" width="322" height="221" rx="6" fill="#fdfaff" stroke="#b792b7" stroke-width="1.5"/>
+<rect x="382" y="153" width="119" height="8" rx="3" fill="#805384"/>
+<g fill="#f1e6f0" stroke="#decbdc"><rect x="380" y="176" width="89" height="146" rx="6"/><rect x="481" y="176" width="89" height="146" rx="6"/><rect x="582" y="176" width="89" height="146" rx="6"/></g>
+<g fill="#805384" opacity=".82"><rect x="393" y="189" width="45" height="5" rx="2"/><rect x="494" y="189" width="45" height="5" rx="2"/><rect x="595" y="189" width="45" height="5" rx="2"/></g>
+<g stroke="#805384" fill="#fdfaff" stroke-width="2" stroke-linejoin="round">
+ <path d="M392 232q32-26 65 0q-33 26-65 0Z"/><path d="M493 232q32-26 65 0q-33 26-65 0Z"/><path d="M594 232q32-26 65 0q-33 26-65 0Z"/>
+</g>
+<g fill="#805384"><circle cx="425" cy="232" r="8"/><circle cx="526" cy="232" r="8"/><circle cx="627" cy="232" r="8"/></g>
+<g stroke="#b792b7" stroke-width="2.4" fill="none" stroke-linecap="round">
+ <path d="M398 218q27-14 54 0"/><path d="M498 216q28-20 54 0"/><path d="M599 214q28-25 54 0"/>
+</g>
+<path d="M494 231q31-19 64 0l8-9" stroke="#805384" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M595 231q31-20 64 0l8-12" stroke="#805384" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g fill="#a16d9e"><path d="M603 205l2-6 2 6 6 2-6 2-2 6-2-6-6-2z"/><path d="M645 200l2-5 2 5 5 2-5 2-2 5-2-5-5-2z"/><circle cx="640" cy="211" r="2.5"/></g>
+<g fill="#b792b7"><rect x="395" y="265" width="60" height="5" rx="2"/><rect x="395" y="277" width="46" height="5" rx="2"/><rect x="496" y="265" width="60" height="5" rx="2"/><rect x="496" y="277" width="48" height="5" rx="2"/><rect x="597" y="265" width="60" height="5" rx="2"/><rect x="597" y="277" width="49" height="5" rx="2"/></g>
+<g fill="#d0add0"><rect x="395" y="294" width="24" height="12" rx="4"/><rect x="496" y="294" width="39" height="12" rx="4"/><rect x="597" y="294" width="57" height="12" rx="4"/></g>
+<g fill="#b792b7"><rect x="381" y="338" width="69" height="5" rx="2"/><rect x="460" y="338" width="107" height="5" rx="2"/></g>
+<!-- Deliver via channels, then measure results -->
+<g fill="#fdfaff" stroke="#decbdc" stroke-width="1.5"><rect x="174" y="374" width="151" height="41" rx="5"/><rect x="354" y="374" width="151" height="41" rx="5"/><rect x="536" y="374" width="151" height="41" rx="5"/></g>
+<g fill="none" stroke="#805384" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+ <rect x="189" y="382" width="19" height="25" rx="3"/><path d="M196 390l6 4-6 4z"/>
+ <path d="M368 391h30l-4-7h-22zM371 391v13h24v-13M381 396h7v8"/>
+ <path d="M553 402v-16M553 402h28M559 398v-6M567 398v-10M575 398v-15"/>
+ <path d="M333 394h13l-4-4M346 394l-4 4M514 394h13l-4-4M527 394l-4 4"/>
+</g>
+<g fill="#b792b7"><rect x="225" y="388" width="82" height="5" rx="2"/><rect x="225" y="398" width="58" height="4" rx="2"/><rect x="411" y="388" width="79" height="5" rx="2"/><rect x="411" y="398" width="61" height="4" rx="2"/><rect x="593" y="388" width="76" height="5" rx="2"/><rect x="593" y="398" width="57" height="4" rx="2"/></g>
+</svg>

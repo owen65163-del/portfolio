@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-labelledby="title desc">
+<title id="title">Econometric modeling of education and adolescent fertility</title>
+<desc id="desc">Schematic scatter plot and three successive regression estimates moving closer to zero. This concept illustration does not reproduce the measured results.</desc>
+<defs>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#b9d9cf" stroke-width="1"/></pattern>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#7daea0"/></pattern>
+</defs>
+<rect width="860" height="500" fill="#dceee8"/>
+<rect width="860" height="500" fill="url(#grid)"/>
+<circle cx="715" cy="120" r="104" fill="#c7e2da" stroke="#7daea0" stroke-width="1.5"/>
+<circle cx="715" cy="120" r="78" fill="none" stroke="#7daea0" stroke-width="1.5"/>
+<rect x="44" y="350" width="144" height="102" fill="url(#dots)" opacity=".72"/>
+<rect x="143" y="63" width="586" height="400" rx="13" fill="#2d7666" opacity=".14"/>
+<rect x="136" y="51" width="586" height="400" rx="13" fill="#f6fbf9" stroke="#7daea0" stroke-width="2"/>
+<path d="M137 105h584" stroke="#b9d9cf" stroke-width="2"/>
+<g fill="#8cbaad"><circle cx="160" cy="78" r="4.5"/><circle cx="176" cy="78" r="4.5"/><circle cx="192" cy="78" r="4.5"/></g>
+<rect x="224" y="72" width="130" height="12" rx="6" fill="#e0f1eb"/>
+<rect x="623" y="65" width="78" height="26" rx="6" fill="#e0f1eb"/>
+<path d="M642 78h39" stroke="#7daea0" stroke-width="3" stroke-linecap="round"/>
+<rect x="159" y="122" width="540" height="307" rx="8" fill="#e0f1eb" stroke="#b9d9cf" stroke-width="1.5"/>
+<!-- Left: schematic scatter and fitted line -->
+<rect x="171" y="135" width="289" height="222" rx="7" fill="#f6fbf9" stroke="#7daea0" stroke-width="1.5"/>
+<g fill="#2d7666"><rect x="190" y="151" width="113" height="9" rx="3"/><rect x="190" y="169" width="78" height="5" rx="2"/></g>
+<g stroke="#c7e2da" fill="none" stroke-width="1"><path d="M197 202H440M197 236H440M197 270H440M197 304H440M237 193v134M277 193v134M317 193v134M357 193v134M397 193v134"/></g>
+<path d="M197 191v136h243" stroke="#7daea0" stroke-width="1.8" fill="none"/>
+<g fill="#67aa9b" opacity=".9">
+  <circle cx="211" cy="215" r="4"/><circle cx="219" cy="197" r="4"/><circle cx="230" cy="225" r="3.5"/><circle cx="244" cy="221" r="3.5"/><circle cx="249" cy="246" r="4"/>
+  <circle cx="258" cy="214" r="3.5"/><circle cx="268" cy="251" r="4"/><circle cx="279" cy="235" r="4"/><circle cx="286" cy="262" r="3.5"/><circle cx="297" cy="243" r="4"/><circle cx="310" cy="268" r="3.5"/>
+  <circle cx="323" cy="250" r="4"/><circle cx="332" cy="283" r="4"/><circle cx="342" cy="265" r="3.5"/><circle cx="350" cy="279" r="3.5"/><circle cx="360" cy="303" r="4"/><circle cx="371" cy="281" r="3.5"/><circle cx="382" cy="291" r="4"/>
+  <circle cx="394" cy="310" r="3.5"/><circle cx="404" cy="297" r="4"/><circle cx="421" cy="316" r="3.5"/><circle cx="429" cy="304" r="3.5"/>
+</g>
+<path d="M208 210L434 315" stroke="#2d7666" stroke-width="3.2" stroke-linecap="round"/>
+<!-- Right: three schematic coefficient estimates -->
+<rect x="472" y="135" width="214" height="222" rx="7" fill="#f6fbf9" stroke="#7daea0" stroke-width="1.5"/>
+<g fill="#2d7666"><rect x="490" y="151" width="126" height="9" rx="3"/><rect x="490" y="169" width="77" height="5" rx="2"/></g>
+<g stroke="#c7e2da" stroke-width="1"><path d="M545 195v123M582 195v123M619 195v123"/></g>
+<path d="M657 193v128" stroke="#7daea0" stroke-width="2" stroke-dasharray="5 5"/>
+<g fill="#8cbaad"><rect x="490" y="208" width="36" height="6" rx="3"/><rect x="490" y="251" width="36" height="6" rx="3"/><rect x="490" y="294" width="36" height="6" rx="3"/></g>
+<g stroke="#2d7666" stroke-width="2.5" stroke-linecap="round"><path d="M536 211h35M536 205v12M571 205v12M565 254h38M565 248v12M603 248v12M620 297h24M620 291v12M644 291v12"/></g>
+<g fill="#2d7666"><circle cx="553" cy="211" r="5"/><circle cx="584" cy="254" r="5"/><circle cx="632" cy="297" r="5"/></g>
+<path d="M537 326h120" stroke="#7daea0" stroke-width="1.5"/>
+<!-- Workflow: structured panel data, model, presentation -->
+<g fill="#f6fbf9" stroke="#b9d9cf" stroke-width="1.5"><rect x="171" y="374" width="152" height="41" rx="5"/><rect x="354" y="374" width="152" height="41" rx="5"/><rect x="536" y="374" width="150" height="41" rx="5"/></g>
+<g fill="none" stroke="#2d7666" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="187" y="384" width="30" height="21" rx="2"/><path d="M187 391h30M187 398h30M197 384v21M207 384v21"/>
+  <path d="M369 387l-7 8 7 8M390 387l7 8-7 8M384 383l-8 24"/>
+  <rect x="551" y="383" width="30" height="22" rx="2"/><path d="M557 400v-8M564 400v-5M571 400v-11"/>
+  <path d="M332 394h14l-4-4M346 394l-4 4M515 394h13l-4-4M528 394l-4 4"/>
+</g>
+<g fill="#8cbaad"><rect x="229" y="389" width="76" height="5" rx="2"/><rect x="229" y="398" width="55" height="4" rx="2"/><rect x="411" y="389" width="77" height="5" rx="2"/><rect x="411" y="398" width="53" height="4" rx="2"/><rect x="593" y="389" width="78" height="5" rx="2"/><rect x="593" y="398" width="53" height="4" rx="2"/></g>
+</svg>
