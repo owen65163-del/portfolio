@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-motion="on" data-site-mode="site" data-route="project-p15" data-site-url="https://hanwen-zhang-portfolio.axialgown3.chatgpt.site">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="An R-based education economics replication study of kindergarten class size, test-score distributions and regression estimates using Project STAR data.">
+  <title>Does Class Size Matter? Evidence from Project STAR — Hanwen Zhang</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/portfolio-logo.svg">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../case-studies.css">
+</head>
+<body>
+<a class="skip-link button primary" href="#main-content">Skip to main content</a>
+<header class="site-header" id="page-top" tabindex="-1">
+  <div class="page-width topbar">
+    <a class="brand" href="../../index.html" data-nav="home" aria-label="Hanwen Zhang, home"><img class="brand-mark" src="../../assets/portfolio-logo.svg" width="64" height="64" alt=""><span>Hanwen Zhang</span></a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a class="nav-home" href="../../index.html" data-nav="home">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10H3z M9 20v-6h6v6"></path></svg>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="../../work/index.html" data-nav="work" aria-current="location">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2 M3 13h18 M10 13v2h4v-2"></path></svg>
+        <span class="nav-label">Work</span>
+      </a>
+      <a href="../../credentials/index.html" data-nav="credentials">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="15" rx="2"></rect><path d="M7 7h10M7 10h10M7 13h4"></path><circle cx="15.5" cy="15" r="2.5"></circle><path d="M14 17v4l1.5-1 1.5 1v-4"></path></svg>
+        <span class="nav-label">Credentials</span>
+      </a>
+      <a href="../../my-story/index.html" data-nav="story">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="4"></circle><path d="M4 21v-1a8 8 0 0 1 16 0v1"></path></svg>
+        <span class="nav-label">My Story</span>
+      </a>
+      <a href="../../contact/index.html" data-nav="contact">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+        <span class="nav-label">Contact</span>
+      </a>
+    </nav>
+    <button class="button settings-trigger" id="display-open" type="button" aria-label="Display settings" aria-haspopup="dialog" aria-controls="display-dialog" hidden><span class="type-icon" aria-hidden="true">Aa</span><span>Display<span class="settings-label-detail"> settings</span></span></button>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+<article class="project-view page-width interactive-case" id="project-p15" data-page-view data-title="Does Class Size Matter? Evidence from Project STAR" aria-labelledby="heading-p15">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol role="list"><li><a href="../../index.html">Home</a></li><li><span class="breadcrumb-separator" aria-hidden="true">›</span><a href="../../work/index.html">Work</a></li><li><span class="breadcrumb-separator" aria-hidden="true">›</span><span aria-current="page">P15 · Does Class Size Matter? Evidence from Project STAR</span></li></ol></nav>
+  <header class="case-heading">
+    <p class="eyebrow"><span>Data &amp; Policy Research</span><span aria-hidden="true">·</span><span>2026</span></p>
+    <h1 id="heading-p15" tabindex="-1">Does Class Size Matter? Evidence from Project STAR</h1>
+    <p><abbr title="University of Toronto Mississauga">UTM</abbr>, 2026</p>
+  </header>
+
+  <div class="case-layout">
+    <div class="case-main">
+      <section class="project-resource" aria-labelledby="resource-p15">
+        <h2 id="resource-p15">Explore the project</h2>
+        <div class="media-shell interactive-project">
+          <figure class="project-illustration">
+            <img src="../../assets/project-star-concept.svg" width="860" height="500" alt="Concept illustration of classrooms with different class sizes, score distributions and the research workflow." decoding="async">
+            <figcaption>Concept illustration</figcaption>
+          </figure>
+          <div class="media-caption">
+            <p class="resource-name">An R-based education economics replication study of kindergarten class size, test-score distributions and regression estimates using Project STAR data.</p>
+            <div class="button-row"><a class="button primary" href="#findings-p15">Explore the findings</a><a class="button outline" href="#r-evidence-p15">View R outputs</a></div>
+          </div>
+        </div>
+      </section>
+      <section class="case-evidence" aria-labelledby="sample-p15">
+        <h2 id="sample-p15">Dataset and analytical sample</h2>
+        <p class="evidence-intro">Public Project STAR data, available in the R AER package. The analysis focuses on kindergarten and uses a consistent complete-case sample for regressions.</p>
+        <dl class="evidence-metrics">
+          <div><dt>Original dataset</dt><dd><strong>11,598</strong><span>Student records</span></dd></div>
+          <div><dt>Variables</dt><dd><strong>47</strong><span>Dataset columns</span></dd></div>
+          <div><dt>Kindergarten</dt><dd><strong>6,325</strong><span>Students in the sample</span></dd></div>
+          <div><dt>OLS sample</dt><dd><strong>3,734</strong><span>Regular and small classes</span></dd></div>
+        </dl>
+      </section>
+      <section class="case-workflow" aria-labelledby="workflow-p15">
+        <h2 id="workflow-p15">Research and modeling</h2>
+        <ol class="workflow-list" role="list">
+          <li><h3>Prepare the data in R</h3><p>Load STAR with AER; explore the 47 variables, filter kindergarten students, create treatment and demographic indicators, and summarize outcomes by class type. Exclude aide classes and missing model variables for a common regression sample.</p></li>
+          <li><h3>Check comparability and visualize outcomes</h3><p>Compare free-lunch eligibility and age across three randomized class types. Use histograms and density curves to examine reading and math distributions before interpreting estimates.</p></li>
+          <li><h3>Estimate and compare models</h3><p>Fit baseline OLS models for reading and math. For reading, add school fixed effects, then student controls (White/Asian indicator, gender and free lunch). Compare coefficients, standard errors and model fit, and consider what the results can and cannot support.</p></li>
+        </ol>
+      </section>
+    </div>
+    <div class="case-sidebar">
+      <section class="case-overview" aria-labelledby="overview-p15">
+        <h2 id="overview-p15">Overview</h2>
+        <div class="prose">
+          <p>Does reducing class size improve early academic achievement? This guided ECO 411 Human Capital and Education in the Economy exercise replicates selected analyses from Alan B. Krueger’s 1999 study using Project STAR.</p>
+          <p>Project STAR began in Tennessee public schools in 1985–86. Students were assigned within schools to small classes (13–17 students), regular classes (22–25) or regular classes with a teacher’s aide. The design enables more credible within-school comparisons than a simple comparison across schools.</p>
+          <p><strong>My role:</strong> Owen (Hanwen) Zhang · implementation and interpretation of assigned R analyses using course-provided examples.</p>
+        </div>
+        <details class="reading-panel"><summary>In plain language</summary><div class="prose"><p>I examined whether kindergarten pupils in smaller classes tended to score higher than those in regular classes. I compared their score distributions and used regression techniques to account for school and student characteristics.</p></div></details>
+      </section>
+      <section class="case-tools" aria-labelledby="tools-p15">
+        <h2 id="tools-p15">Digital literacy</h2>
+        <ul class="tool-list"><li>R / R Markdown</li><li>tidyverse</li><li>ggplot2</li><li>AER</li><li>stargazer</li><li>OLS regression</li><li>School fixed effects</li><li>Experimental design</li></ul>
+      </section>
+      <section class="project-context" aria-labelledby="context-p15">
+        <h2 id="context-p15">Evidence context</h2>
+        <p>Within-school random assignment improves causal credibility, but a pooled baseline comparison is not the same as a within-school estimate. Missing scores, complete-case selection, treatment assignment and adherence, and differences between historical Tennessee schools and present-day Ontario all matter. The reported R summaries use conventional standard errors, not classroom-clustered inference.</p>
+      </section>
+      <section class="related-projects" aria-labelledby="related-p15">
+        <h2 id="related-p15">Related projects</h2>
+        <ul><li><a href="../../work/p12/index.html">Female Secondary School Enrollment and Adolescent Fertility</a></li><li><a href="../../work/p2/index.html">Policy Brief and Data Visualization</a></li><li><a href="../../work/p5/index.html">SpaceHACK for Sustainability</a></li></ul>
+      </section>
+    </div>
+  </div>
+  <div class="star-research">
+    <section class="case-evidence" aria-labelledby="findings-heading-p15" id="findings-p15">
+      <h2 id="findings-heading-p15">Descriptive statistics and balance check</h2>
+      <p class="evidence-intro">The three original class groups show similar average ages and broadly similar free-lunch eligibility. The unadjusted class means suggest higher scores in small classes; these means use available scores and should not be confused with the complete-case regression estimates.</p>
+      <div class="star-table-wrap" role="region" aria-label="Descriptive statistics table, scroll horizontally if needed" tabindex="0">
+        <table class="star-table"><caption>Kindergarten summary by class type</caption><thead><tr><th scope="col">Class type</th><th scope="col">Mean reading score</th><th scope="col">Mean math score</th><th scope="col">Free lunch</th><th scope="col">Mean age (years)</th></tr></thead><tbody>
+          <tr><th scope="row">Regular</th><td>434.7</td><td>483.2</td><td>47.74%</td><td>5.429</td></tr>
+          <tr class="star-highlight"><th scope="row">Small</th><td>440.5</td><td>490.9</td><td>47.09%</td><td>5.440</td></tr>
+          <tr><th scope="row">Regular + aide</th><td>435.4</td><td>482.8</td><td>50.27%</td><td>5.434</td></tr>
+        </tbody></table>
+      </div>
+      <div class="prose"><p>The small-class students score 5.8 points higher in reading and 7.7 points higher in math than regular-class students in these descriptive means. The balance check is consistent with random assignment but does not, on its own, establish perfect balance.</p></div>
+    </section>
+    <section aria-labelledby="plots-p15">
+      <h2 id="plots-p15">Score distributions</h2>
+      <p class="evidence-intro">Four original ggplot2 visualizations from the completed R exercise. Histograms show the number of students; density curves compare regular versus small classes after excluding aide classes.</p>
+      <div class="star-figure-grid"><figure class="star-figure">
+      <a class="star-image-link" href="../../assets/project-star/reading-histogram.webp" target="_blank" rel="noopener" aria-label="View full-size original: Reading score distribution"><img src="../../assets/project-star/reading-histogram.webp" alt="Histogram of kindergarten reading test scores, concentrated around 420–440, with a long right tail." loading="lazy" decoding="async"></a>
+      <figcaption><h3>Reading score distribution</h3><p>Most reading scores fall between 400 and 470. The tallest bins are near 420–440, and a small number of high scores extend the right tail. The histogram uses 10-point bins.</p><a href="../../assets/project-star/reading-histogram.webp" target="_blank" rel="noopener">View original at full size</a></figcaption>
+    </figure><figure class="star-figure">
+      <a class="star-image-link" href="../../assets/project-star/math-histogram.webp" target="_blank" rel="noopener" aria-label="View full-size original: Math score distribution"><img src="../../assets/project-star/math-histogram.webp" alt="Histogram of kindergarten mathematics scores, concentrated around 480–490 and more widely spread than reading scores." loading="lazy" decoding="async"></a>
+      <figcaption><h3>Math score distribution</h3><p>Math scores cluster near 480–490 and are more dispersed than reading scores. The distribution has fewer observations at the extremes and is less right-skewed than reading.</p><a href="../../assets/project-star/math-histogram.webp" target="_blank" rel="noopener">View original at full size</a></figcaption>
+    </figure><figure class="star-figure">
+      <a class="star-image-link" href="../../assets/project-star/reading-density.webp" target="_blank" rel="noopener" aria-label="View full-size original: Reading scores by class type"><img src="../../assets/project-star/reading-density.webp" alt="Density curves for regular classes in coral and small classes in teal. The small-class curve is shifted slightly to the right." loading="lazy" decoding="async"></a>
+      <figcaption><h3>Reading scores by class type</h3><p>The teal small-class curve lies slightly farther right than the coral regular-class curve, suggesting higher reading scores on average. The curves overlap substantially; this is descriptive evidence, not proof of causation.</p><a href="../../assets/project-star/reading-density.webp" target="_blank" rel="noopener">View original at full size</a></figcaption>
+    </figure><figure class="star-figure">
+      <a class="star-image-link" href="../../assets/project-star/math-density.webp" target="_blank" rel="noopener" aria-label="View full-size original: Math scores by class type"><img src="../../assets/project-star/math-density.webp" alt="Density curves for regular classes in coral and small classes in teal, with small classes slightly shifted toward higher scores." loading="lazy" decoding="async"></a>
+      <figcaption><h3>Math scores by class type</h3><p>The small-class curve is also shifted slightly toward higher math scores. A density plot compares the shapes of the distributions, not the number of students in each group.</p><a href="../../assets/project-star/math-density.webp" target="_blank" rel="noopener">View original at full size</a></figcaption>
+    </figure></div>
+    </section>
+    <section class="case-evidence" aria-labelledby="r-evidence-heading-p15" id="r-evidence-p15">
+      <h2 id="r-evidence-heading-p15">Baseline regression results</h2>
+      <p class="evidence-intro">Class type is a binary indicator (small = 1, regular = 0). Both baseline regressions use the same 3,734 complete observations. All coefficients are in raw test-score points.</p>
+      <dl class="evidence-metrics">
+        <div><dt>Reading · small-class coefficient</dt><dd><strong>+5.896</strong><span>p = 1.56 × 10<sup>−8</sup></span></dd></div>
+        <div><dt>Math · small-class coefficient</dt><dd><strong>+8.204</strong><span>p = 2.55 × 10<sup>−7</sup></span></dd></div>
+        <div><dt>Reading with school + student controls</dt><dd><strong>+6.697</strong><span>p &lt; 0.01 (reported)</span></dd></div>
+      </dl>
+      <div class="star-table-wrap" role="region" aria-label="Baseline regression table, scroll horizontally if needed" tabindex="0">
+        <table class="star-table"><caption>Baseline OLS summary transcribed from R</caption><thead><tr><th scope="col">Statistic</th><th scope="col">Reading</th><th scope="col">Math</th></tr></thead><tbody>
+          <tr><th scope="row">Intercept (regular class)</th><td>434.6847</td><td>483.266</td></tr>
+          <tr class="star-highlight"><th scope="row">Small-class coefficient</th><td>5.8958</td><td>8.204</td></tr>
+          <tr><th scope="row">Standard error (small)</th><td>1.0402</td><td>1.589</td></tr>
+          <tr><th scope="row">t statistic (small)</th><td>5.668</td><td>5.164</td></tr>
+          <tr><th scope="row">p-value (small)</th><td>1.56e−08</td><td>2.55e−07</td></tr>
+          <tr><th scope="row">R²</th><td>0.008534</td><td>0.007094</td></tr>
+          <tr><th scope="row">Adjusted R²</th><td>0.008269</td><td>0.006828</td></tr>
+          <tr><th scope="row">Residual standard error</th><td>31.70</td><td>48.42</td></tr>
+          <tr><th scope="row">Observations</th><td>3,734</td><td>3,734</td></tr>
+        </tbody></table>
+      </div>
+      <div class="star-figure-grid"><figure class="star-figure">
+      <a class="star-image-link" href="../../assets/project-star/reading-ols.webp" target="_blank" rel="noopener" aria-label="View full-size original: Original R output: reading OLS"><img src="../../assets/project-star/reading-ols.webp" alt="R summary of readk regressed on small: intercept 434.6847, coefficient 5.8958, standard error 1.0402, p-value 1.56e-08, R-squared 0.008534." loading="lazy" decoding="async"></a>
+      <figcaption><h3>Original R output: reading OLS</h3><p>The coefficient on small is positive and statistically significant in the reported model; the low R² indicates that class type alone explains little of the variation in individual scores.</p><a href="../../assets/project-star/reading-ols.webp" target="_blank" rel="noopener">View original at full size</a></figcaption>
+    </figure><figure class="star-figure">
+      <a class="star-image-link" href="../../assets/project-star/math-ols.webp" target="_blank" rel="noopener" aria-label="View full-size original: Original R output: math OLS"><img src="../../assets/project-star/math-ols.webp" alt="R summary of mathk regressed on small: intercept 483.266, coefficient 8.204, standard error 1.589, p-value 2.55e-07, R-squared 0.007094." loading="lazy" decoding="async"></a>
+      <figcaption><h3>Original R output: math OLS</h3><p>The math estimate is a positive 8.204-point difference. This is a baseline comparison; no school-fixed-effects math model was reported in the provided exercise.</p><a href="../../assets/project-star/math-ols.webp" target="_blank" rel="noopener">View original at full size</a></figcaption>
+    </figure></div>
+      <div class="decision-card"><h3>Interpreting significance and fit</h3><p>Small-class students have higher mean outcomes in the baseline models. The very small reported p-values indicate evidence against a zero coefficient under the models’ assumptions, while R² below 1% means class type alone explains little of individual score variation. Statistical significance is not the same as strong predictive performance or proof of causation.</p></div>
+    </section>
+    <section class="case-evidence" aria-labelledby="model-p15">
+      <h2 id="model-p15">Reading model comparison</h2>
+      <p class="evidence-intro">The same outcome and sample are used across all three models. School fixed effects compare pupils within the same school; the final model additionally adjusts for observed student characteristics.</p>
+      <div class="star-table-wrap" role="region" aria-label="Reading model comparison table, scroll horizontally if needed" tabindex="0">
+        <table class="star-table star-model-table"><caption>Reported coefficients (standard errors in parentheses)</caption><thead><tr><th scope="col">Variable</th><th scope="col">(1) Baseline OLS</th><th scope="col">(2) School fixed effects</th><th scope="col">(3) Fixed effects + controls</th></tr></thead><tbody>
+          <tr class="star-highlight"><th scope="row">Small class</th><td>5.896***<small>(1.040)</small></td><td>6.698***<small>(0.953)</small></td><td>6.697***<small>(0.916)</small></td></tr>
+          <tr><th scope="row">White/Asian indicator</th><td>—</td><td>—</td><td>7.971***<small>(1.900)</small></td></tr>
+          <tr><th scope="row">Girl indicator</th><td>—</td><td>—</td><td>6.349***<small>(0.902)</small></td></tr>
+          <tr><th scope="row">Free lunch</th><td>—</td><td>—</td><td>−15.244***<small>(1.079)</small></td></tr>
+          <tr><th scope="row">Constant</th><td>434.685***<small>(0.709)</small></td><td>446.509***<small>(4.139)</small></td><td>440.187***<small>(4.346)</small></td></tr>
+          <tr><th scope="row">School fixed effects</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Student controls</th><td>No</td><td>No</td><td>Yes</td></tr>
+          <tr><th scope="row">Observations</th><td>3,734</td><td>3,734</td><td>3,734</td></tr>
+          <tr><th scope="row">R²</th><td>0.009</td><td>0.225</td><td>0.284</td></tr>
+        </tbody></table>
+      </div>
+      <p class="star-table-note">Significance as reported: * p &lt; 0.1; ** p &lt; 0.05; *** p &lt; 0.01. Student-characteristic coefficients are conditional associations, not causal effects.</p>
+      <div class="star-model-visual" aria-label="Reading small-class coefficient comparison">
+        <h3>Estimated small-class difference (reading points)</h3>
+        <div class="star-bar-row"><span>Baseline OLS</span><div class="star-bar-track"><div style="width:73.70%"></div></div><strong>5.896</strong></div>
+        <div class="star-bar-row"><span>School fixed effects</span><div class="star-bar-track"><div style="width:83.725%"></div></div><strong>6.698</strong></div>
+        <div class="star-bar-row"><span>Fixed effects + controls</span><div class="star-bar-track"><div style="width:83.7125%"></div></div><strong>6.697</strong></div>
+        <p class="star-table-note">Bars begin at zero and use a common scale of 0–8 score points. Values transcribed from the R table.</p>
+      </div>
+      <div class="star-model-evidence"><figure class="star-figure">
+      <a class="star-image-link" href="../../assets/project-star/reading-models.webp" target="_blank" rel="noopener" aria-label="View full-size original: Original R output: three reading models"><img src="../../assets/project-star/reading-models.webp" alt="Stargazer regression table for three reading models, showing small-class estimates 5.896, 6.698 and 6.697, and R-squared 0.009, 0.225 and 0.284." loading="lazy" decoding="async"></a>
+      <figcaption><h3>Original R output: three reading models</h3><p>The coefficient increases once school fixed effects are added and barely moves after student controls are included. All models use the same 3,734 observations.</p><a href="../../assets/project-star/reading-models.webp" target="_blank" rel="noopener">View original at full size</a></figcaption>
+    </figure><div class="decision-list">
+        <div class="decision-card"><h3>School effects matter</h3><p>Adding school fixed effects raises the estimate from 5.896 to 6.698 points. The model accounts for persistent school-level differences and better reflects the within-school assignment design.</p></div>
+        <div class="decision-card"><h3>Student controls barely change the estimate</h3><p>The final estimate is 6.697 points. Its stability after student controls is consistent with the expected comparability from random assignment within schools.</p></div>
+        <div class="decision-card"><h3>Model fit improves</h3><p>R² rises from 0.009 to 0.225 and 0.284. Additional variables explain more in-sample score variation, but this does not establish greater causal accuracy.</p></div>
+      </div></div>
+    </section>
+    <section aria-labelledby="policy-p15">
+      <h2 id="policy-p15">Policy implications and limitations</h2>
+      <div class="decision-list">
+        <div class="decision-card"><h3>Test before expanding</h3><p>A practical recommendation is a small-scale Ontario kindergarten class-size pilot, measuring reading and math outcomes and evaluating the extra cost of teachers and classrooms before expanding the policy.</p></div>
+        <div class="decision-card"><h3>External validity and inference</h3><p>Local class sizes, student needs, school resources and education systems may differ from Tennessee in the 1980s. Consider missing outcomes, assignment and adherence, classroom-level dependence and appropriate robust inference in any follow-up analysis.</p></div>
+      </div>
+    </section>
+    <section class="case-evidence" aria-labelledby="source-p15">
+      <h2 id="source-p15">Research sources</h2>
+      <div class="prose"><p>Krueger, A. B. (1999). Experimental estimates of education production functions. <em>The Quarterly Journal of Economics.</em> Project STAR data (R package AER). The figures and regression tables above are original outputs supplied from Owen (Hanwen) Zhang’s ECO 411 Problem Set 2, 2026, a course-guided analysis with provided starter code. Values are reproduced from those outputs, not dynamically recalculated on this website.</p></div>
+    </section>
+  </div>
+  <nav class="project-pagination" aria-label="Project navigation">
+    <div class="series-index">
+      <p>Project 15 of 15</p>
+      <ol class="series-jumps" aria-label="Jump to a project"><li><a href="../../work/p1/index.html" aria-label="P1: Brand Visual Communication">P1</a></li><li><a href="../../work/p2/index.html" aria-label="P2: Policy Brief and Data Visualization">P2</a></li><li><a href="../../work/p3/index.html" aria-label="P3: Self Portrait">P3</a></li><li><a href="../../work/p4/index.html" aria-label="P4: IT System Redesign">P4</a></li><li><a href="../../work/p5/index.html" aria-label="P5: SpaceHACK for Sustainability">P5</a></li><li><a href="../../work/p6/index.html" aria-label="P6: Restaurant Digital Marketing">P6</a></li><li><a href="../../work/p7/index.html" aria-label="P7: Asian Beauty Representation Analysis">P7</a></li><li><a href="../../work/p8/index.html" aria-label="P8: TreeTest Studio">P8</a></li><li><a href="../../work/p9/index.html" aria-label="P9: CardSort Studio">P9</a></li><li><a href="../../work/p10/index.html" aria-label="P10: UTM Bike Share">P10</a></li><li><a href="../../work/p11/index.html" aria-label="P11: Mississauga Recreation Redesign">P11</a></li><li><a href="../../work/p12/index.html" aria-label="P12: Female Secondary School Enrollment and Adolescent Fertility">P12</a></li><li><a href="../../work/p13/index.html" aria-label="P13: Half Magic Beauty: Marketing Communications Campaign">P13</a></li><li><a href="../../work/p14/index.html" aria-label="P14: The Borgen Project: Media Outreach Strategy">P14</a></li><li><a href="../../work/p15/index.html" aria-label="P15: Does Class Size Matter? Evidence from Project STAR" aria-current="location">P15</a></li></ol>
+    </div>
+    <div class="project-step-row"><a class="project-step project-step-previous" rel="prev" href="../../work/p14/index.html"><span>Previous project</span><strong>P14 · The Borgen Project: Media Outreach Strategy</strong></a><a class="project-step project-step-next project-step-index" href="../../work/index.html"><span>Last project in the series</span><strong>View all projects</strong></a></div>
+  </nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="page-width">
+    <div class="footer-top">
+      <p>Hanwen Zhang <span aria-hidden="true">/</span> Portfolio</p>
+      <nav aria-label="Footer navigation"><a href="../../work/index.html">Project index</a><a href="../../credentials/index.html">Credentials</a><a href="../../contact/index.html">Contact Hanwen</a><a href="#page-top">Back to top</a></nav>
+    </div>
+    <details class="glossary" id="glossary"><summary>Portfolio glossary</summary><dl><div><dt>UTM</dt><dd>University of Toronto Mississauga.</dd></div><div><dt>Policy brief</dt><dd>A short document that gives decision-makers the evidence they need about a policy issue.</dd></div><div><dt>Data visualization</dt><dd>Showing information using charts, maps or other graphics.</dd></div><div><dt>Secondary data</dt><dd>Information already collected by another person or organization.</dd></div><div><dt>Empirical research</dt><dd>Research based on what people observe, measure or test.</dd></div><div><dt>Qualitative and quantitative analysis</dt><dd>Studying descriptions or experiences, and studying numbers or measurements.</dd></div><div><dt>ArcGIS</dt><dd>Software for making maps and studying information about places.</dd></div><div><dt>Design thinking</dt><dd>A way to understand what users need, try ideas and test them with users.</dd></div><div><dt>Marketing funnel</dt><dd>The steps a customer takes from first hearing about a business to buying from it.</dd></div><div><dt>K-pop</dt><dd>Korean popular music.</dd></div><div><dt>Michel Foucault</dt><dd>A French thinker whose work examined how ideas, institutions and power shape society.</dd></div><div><dt>Aesthetic fluidity</dt><dd>The way ideas about beauty and style can change across communities or over time.</dd></div><div><dt>Information architecture</dt><dd>Organizing and labelling information so people can find what they need.</dd></div><div><dt>Tree testing</dt><dd>Testing whether people can find information using only a website’s navigation structure.</dd></div><div><dt>Card sorting</dt><dd>Grouping information to learn how people expect it to be organized.</dd></div><div><dt>UX</dt><dd>User experience: how a person understands and uses a product or service.</dd></div></dl></details>
+    <p class="footer-credit">Designed &amp; Built by Hanwen Zhang © 2026</p>
+  </div>
+</footer>
+<dialog id="display-dialog" class="site-dialog" aria-labelledby="display-title">
+  <div class="dialog-heading"><h2 id="display-title">Display settings</h2><button class="button outline" type="button" data-dialog-close autofocus>Close settings</button></div>
+  <form id="display-settings">
+    <fieldset>
+      <legend>Color theme</legend>
+      <label class="setting-option"><input type="radio" name="theme" value="light" checked>Light</label>
+      <label class="setting-option"><input type="radio" name="theme" value="dark">Dark</label>
+      <label class="setting-option"><input type="radio" name="theme" value="contrast">High contrast</label>
+    </fieldset>
+    <label class="setting-label" for="text-scale">Text size</label>
+    <select id="text-scale" name="textSize">
+      <option value="100">100%</option><option value="115">115%</option><option value="130">130%</option><option value="150">150%</option>
+    </select>
+    <label class="setting-option"><input type="checkbox" name="spacing">Increase line and paragraph spacing</label>
+    <label class="setting-label" for="motion-setting">Animation</label>
+    <select id="motion-setting" name="motion">
+      <option value="on" selected>Play animations</option>
+      <option value="system">Follow system settings</option>
+      <option value="reduce">Reduce motion</option>
+    </select>
+    <button class="button outline" type="reset">Reset display settings</button>
+  </form>
+</dialog>
+<script type="application/json" id="portfolio-routes">{"paths":{"home":"","work":"work/","story":"my-story/","contact":"contact/","project-p1":"work/p1/","project-p2":"work/p2/","project-p3":"work/p3/","project-p4":"work/p4/","project-p5":"work/p5/","project-p6":"work/p6/","project-p7":"work/p7/","project-p4-part-b":"work/p4/part-b/","project-p8":"work/p8/","project-p9":"work/p9/","project-p10":"work/p10/","project-p11":"work/p11/","project-p12":"work/p12/","project-p13":"work/p13/","credentials":"credentials/","project-p14":"work/p14/","project-p15":"work/p15/"},"aliases":{"portfolio-main":"home","portfolio-main2":"work","portfolio-main3":"work","portfolio-mystory":"story","portfolio-p1":"project-p1","portfolio-p2":"project-p2","portfolio-p3":"project-p3","portfolio-p4":"project-p4","portfolio-p5":"project-p5","portfolio-p6":"project-p6","portfolio-p7":"project-p7","portfolio-p4-part-b":"project-p4-part-b","portfolio-p8":"project-p8","portfolio-p9":"project-p9","portfolio-p10":"project-p10","portfolio-p11":"project-p11","portfolio-p12":"project-p12","portfolio-p13":"project-p13","portfolio-credentials":"credentials","portfolio-p14":"project-p14","portfolio-p15":"project-p15"}}</script>
+<script src="../../portfolio.js" defer></script>
+</body>
+</html>

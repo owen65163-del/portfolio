@@ -3,13 +3,16 @@
 Updated static portfolio, ready for GitHub Pages. No build step, package installation, API key, or backend is needed.
 
 ## What changed
+- 丁一型·修03·精1: standardized the P15 subtitle to UTM, 2026 and introduced a matching 860 × 500 concept vector illustration on the Work card and detail view. All seven original R outputs and the remainder of P15 are unchanged.
+- Added P15, Does Class Size Matter? Evidence from Project STAR, under Data & Policy Research. All seven original output images are bundled in assets/project-star, with descriptive statistics, regression tables and interpretations, methodology, and policy limitations. Original results are displayed, not recalculated. The guided course notebook itself is not republished. Updated all current project counts, filters, search, comparison metadata, series links and routes to 15 projects. The three previously featured homepage cases are preserved.
+- This revision is based on the supplied 丁一型稳1 archive, retaining the generation and model; the new expansion is numbered 丁一型·修02·扩1.
 - Fixed P7's Play on the portfolio site action. The player is completely hidden on initial load; clicking the actual button creates an embedded YouTube iframe on the same page. Close video player removes the iframe, stops playback and hides the panel again. The separate Watch project video on YouTube button remains available.
 - Removed the legacy local-file redirect to the previous published site. YouTube playback requires a valid embedding context and video permissions. Direct file previews may lack the HTTP referrer required by YouTube; use the deployed GitHub Pages site or run `python3 -m http.server 8000` from the extracted site root and open `http://localhost:8000/work/p7/` to test inline playback.
 - Redesigned the homepage to match the approved Featured projects concept: P13 (market and consumer research), P11 (UX research and design), and P12 (data and policy research) appear directly after the original introduction, with their concept covers, short summaries, and direct case-study links.
 - Kept the original two-panel geometry animation and Pause/Resume animation button beneath the featured projects, along with photo hover effects and the existing motion-accessibility settings. The View all 14 projects button opens the Work index. The homepage cards are supplementary links, not additional Work entries.
 - Added Internship Project to the Work filters. P14 now belongs to both Market & Consumer Research and Internship Project, with one card and shared comparison metadata. All other assignments and P1–P14 order are unchanged.
 - P5 now has three actions: View participation letter, Open project results on Google Drive, and Preview project results. The preview opens inline on the P5 page using the shared document preview component.
-- The ZIP contains a version-named top-level folder (Hanwen Portfolio 丁一型稳1). Copy the contents of that folder, not the folder itself, into the GitHub Pages publishing root.
+- The prior ZIP contained a version-named top-level folder (Hanwen Portfolio 丁一型稳1). The current ZIP uses the revision name above. Copy the contents of that folder, not the folder itself, into the GitHub Pages publishing root.
 - Added P14 The Borgen Project: Media Outreach Strategy (2026 internship), categorized under Market & Consumer Research and clearly marked Internship Project. The new case introduces the organization, summarizes the media outreach package and separates produced materials from the proposed placement goal. It includes the original PDF on Google Drive and the organization’s official website.
 - P5 now offers View participation letter and View project results side by side, with the final SpaceHACK presentation on Google Drive and a brief summary of the team’s findings and recommendations.
 - The Work grid, search, comparison, routes and project navigation now cover P1–P14 in numerical order.
@@ -39,4 +42,4 @@ Keep all files and subfolders together and open `index.html` in a browser. Local
 
 All internal routes are relative, so the portfolio can be hosted at a GitHub Pages project URL.
 
-The project covers are original concept illustrations, not screenshots, actual model drawings, maps of real study areas, or data visualizations of actual study results. The linked projects remain hosted in their own repositories.
+P1–P15 project covers are original concept illustrations. P15’s supplied R visualizations remain in the project evidence. The linked projects remain hosted in their own repositories.
